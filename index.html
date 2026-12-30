@@ -16,8 +16,8 @@
     <p class="lede">Every song from the series, in the order Josh posted it. Play the whole run, track what you've heard, vote on what should come next, and fix anything we got wrong.</p>
     <div class="hero-actions">
       <a class="button primary" href="#tracks">Start listening</a>
-      <a class="button" href="https://github.com/Goot449/TunechiNeverLeft/issues/new?template=suggest-song.yml" target="_blank" rel="noopener">Suggest the next song</a>
-      <a class="button ghost" href="https://github.com/Goot449/TunechiNeverLeft/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Submit a correction</a>
+      <a class="button" href="#vote">Suggest the next song</a>
+      <a class="button ghost" href="#contribute">Submit a correction</a>
     </div>
     <dl class="stats" aria-label="Playlist statistics">
       <div><dt id="stat-total">—</dt><dd>tracks</dd></div>
@@ -40,7 +40,7 @@
       <div id="queues" class="queue-grid"></div>
     </section>
 
-    <section class="panel" aria-labelledby="vote-heading">
+    <section id="vote" class="panel" aria-labelledby="vote-heading">
       <div class="section-head">
         <div>
           <p class="eyebrow">What should Josh post next?</p>
@@ -51,7 +51,18 @@
       <div id="suggestions" class="suggestions" aria-live="polite">
         <p class="muted">Loading suggestions from GitHub…</p>
       </div>
-      <a class="button primary" href="https://github.com/Goot449/TunechiNeverLeft/issues/new?template=suggest-song.yml" target="_blank" rel="noopener">Suggest a song</a>
+      <form id="suggestion-form" class="contrib-form">
+        <h3>Suggest a song right here</h3>
+        <div class="form-grid">
+          <label>Artist<input name="artist" required placeholder="Lil Wayne feat. …" autocomplete="off"></label>
+          <label>Song title<input name="title" required placeholder="Song title" autocomplete="off"></label>
+        </div>
+        <label>Link to the song (optional)<input name="link" type="url" placeholder="https://…" autocomplete="off"></label>
+        <label>Why this one?<textarea name="why" required rows="3" placeholder="Era, feature, deep cut, story — what makes it a good fit?"></textarea></label>
+        <p id="suggestion-warning" class="form-warning" role="status"></p>
+        <button class="button primary" type="submit">Review &amp; submit suggestion</button>
+        <p class="form-note">This opens GitHub with everything prefilled — one final click there posts it and starts the voting. GitHub sign-in keeps the board spam-free and makes votes one-per-person.</p>
+      </form>
     </section>
 
     <section id="tracks" class="panel" aria-labelledby="tracks-heading">
@@ -94,14 +105,21 @@
       <p id="empty-state" class="muted" hidden>No tracks match that search/filter.</p>
     </section>
 
-    <section class="panel contribute" aria-labelledby="contribute-heading">
+    <section id="contribute" class="panel contribute" aria-labelledby="contribute-heading">
       <p class="eyebrow">Help keep it accurate</p>
       <h2 id="contribute-heading">Corrections welcome</h2>
-      <p>Wrong title, wrong link, a better official upload, or a track we missed? The track list is a plain CSV in the repo — edit <code>data/tracks.csv</code> and open a pull request. Maintainers validate the format, links, duplicates, and ordering before anything merges.</p>
+      <p>Wrong title, wrong link, a better official upload, or a track we missed? Report it right here — or, if you're comfortable editing the CSV, open a pull request against <code>data/tracks.csv</code>. Every track below also has a “Fix” button that prefills this form.</p>
+      <form id="correction-form" class="contrib-form">
+        <label>Track number and title<input name="track" required placeholder="#45 — Put The Light On Me" autocomplete="off"></label>
+        <label>What's wrong?<textarea name="problem" required rows="2" placeholder="The YouTube link opens a different song / the artist credit is missing a feature / …"></textarea></label>
+        <label>What's the correct information?<textarea name="fix" required rows="2" placeholder="Correct title, credit, date, or replacement link."></textarea></label>
+        <label>Evidence<textarea name="evidence" required rows="2" placeholder="Links that prove the fix — the Instagram reel, an official upload, Apple Music page, etc."></textarea></label>
+        <button class="button primary" type="submit">Review &amp; submit correction</button>
+        <p class="form-note">This opens GitHub with everything prefilled — one final click there posts the correction for a maintainer to apply.</p>
+      </form>
       <div class="hero-actions">
-        <a class="button primary" href="https://github.com/Goot449/TunechiNeverLeft/edit/main/data/tracks.csv" target="_blank" rel="noopener">Edit the track data</a>
-        <a class="button" href="https://github.com/Goot449/TunechiNeverLeft/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">How to contribute</a>
-        <a class="button ghost" href="https://github.com/Goot449/TunechiNeverLeft/issues/new?template=correction.yml" target="_blank" rel="noopener">Report a correction instead</a>
+        <a class="button" href="https://github.com/Goot449/TunechiNeverLeft/edit/main/data/tracks.csv" target="_blank" rel="noopener">Or edit the track data as a pull request</a>
+        <a class="button ghost" href="https://github.com/Goot449/TunechiNeverLeft/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">How to contribute</a>
       </div>
     </section>
   </main>

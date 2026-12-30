@@ -136,3 +136,22 @@ footer { padding: 12px 0 48px; color: var(--muted); font-size: .92rem; }
   .heard-control { grid-column: 2; }
   .position { font-size: 1.05rem; }
 }
+.contrib-form { display: grid; gap: 14px; margin-top: 22px; padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel-2); }
+.contrib-form h3 { margin: 0; font-size: 1.25rem; }
+.contrib-form label { display: grid; gap: 7px; color: var(--muted); font-weight: 700; }
+.contrib-form input, .contrib-form textarea {
+  width: 100%; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px;
+  background: #101018; color: var(--text); font: inherit; font-weight: 400; resize: vertical;
+}
+.contrib-form input:focus, .contrib-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.form-note { margin: 0; color: var(--muted); font-size: .9rem; }
+.form-warning { margin: 0; color: #ff9a9a; font-weight: 700; }
+.form-warning:empty { display: none; }
+.contrib-form .button { justify-self: start; }
+.track-links .fix-button {
+  padding: 6px 10px; border: 1px solid var(--line); border-radius: 999px;
+  background: transparent; color: var(--muted); font: inherit; font-size: .86rem; font-weight: 750; cursor: pointer;
+}
+.track-links .fix-button:hover { border-color: var(--red); color: #ff9a9a; }
+@media (max-width: 760px) { .form-grid { grid-template-columns: 1fr; } }

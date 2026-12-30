@@ -10,12 +10,12 @@ A fan-made, listen-in-order index of [@justjoshgreer](https://www.instagram.com/
 - Links each track to Apple Music and/or YouTube where a confident match exists, plus the original Instagram reel.
 - Generates YouTube queue links in parts of up to 50 videos.
 - Lets each visitor track their own “heard” progress in their browser, with export/import to move progress between devices.
-- Shows song suggestions from GitHub issues, ranked by 👍 votes.
-- Accepts corrections as pull requests against [`data/tracks.csv`](data/tracks.csv).
+- Shows song suggestions from GitHub issues, ranked by 👍 votes, with an in-page suggestion form.
+- Accepts corrections through an in-page form (each track has a “Fix” button) or as pull requests against [`data/tracks.csv`](data/tracks.csv).
 
 ## Suggest or vote on the next song
 
-Open a [song suggestion](https://github.com/Goot449/TunechiNeverLeft/issues/new?template=suggest-song.yml), or vote on an existing suggestion by adding a 👍 reaction to its issue. The site's leaderboard is generated from those reactions.
+Use the suggestion form on the site, or open a [song suggestion](https://github.com/Goot449/TunechiNeverLeft/issues/new?template=suggest-song.yml) directly. Vote on an existing suggestion by adding a 👍 reaction to its issue; the site's leaderboard is generated from those reactions. Because GitHub Pages is static (no backend or secrets), the in-page forms open GitHub with everything prefilled for one final click — that keeps posting and voting spam-resistant and one-vote-per-person.
 
 ## Correct the track list
 

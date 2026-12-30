@@ -2,6 +2,7 @@ const REPO = "Goot449/TunechiNeverLeft";
 const HEARD_KEY = "tunechi-never-left-heard-v1";
 
 let tracks = [];
+let openSuggestions = [];
 let activeFilter = "all";
 let heard = new Set(JSON.parse(localStorage.getItem(HEARD_KEY) || "[]"));
 
@@ -170,6 +171,18 @@ function renderTracks() {
       links.append(none);
     }
     links.append(trackLink("Instagram reel", track.instagram_url));
+    const fixButton = document.createElement("button");
+    fixButton.type = "button";
+    fixButton.className = "fix-button";
+    fixButton.textContent = "Fix";
+    fixButton.title = `Report a correction for track ${track.position}`;
+    fixButton.addEventListener("click", () => {
+      const form = $("#correction-form");
+      form.elements.track.value = `#${track.position} — ${track.artist} — ${track.title}`;
+      document.querySelector("#contribute")?.scrollIntoView({ behavior: "smooth" });
+      form.elements.problem.focus({ preventScroll: true });
+    });
+    links.append(fixButton);
     body.append(title, meta, links);
 
     const label = document.createElement("label");
@@ -217,6 +230,7 @@ async function renderSuggestions() {
         cleanTitle: issue.title.replace(/^\[Suggestion\]\s*/i, "")
       }))
       .sort((a, b) => b.votes - a.votes || new Date(b.created_at) - new Date(a.created_at));
+    openSuggestions = suggestions;
 
     container.replaceChildren();
     if (!suggestions.length) {
@@ -333,3 +347,53 @@ $("#reset-progress").addEventListener("click", () => {
 });
 
 init();
+
+
+function normalizeText(value) {
+  return value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+function issueFormUrl(template, title, fields) {
+  const params = new URLSearchParams({ template, title, ...fields });
+  return `https://github.com/${REPO}/issues/new?${params.toString()}`;
+}
+
+$("#suggestion-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const artist = form.elements.artist.value.trim();
+  const title = form.elements.title.value.trim();
+  const warning = $("#suggestion-warning");
+  const wanted = normalizeText(`${artist} ${title}`);
+  const inSeries = tracks.find((track) => normalizeText(`${track.artist} ${track.title}`) === wanted);
+  const alreadySuggested = openSuggestions.find((suggestion) => normalizeText(suggestion.cleanTitle) === wanted);
+  if (inSeries) {
+    warning.textContent = `That song is already #${inSeries.position} in the series, so it doesn't need a suggestion.`;
+    return;
+  }
+  if (alreadySuggested) {
+    warning.innerHTML = `That song is already on the board — <a href="${alreadySuggested.html_url}" target="_blank" rel="noopener">vote for the existing suggestion</a> instead.`;
+    return;
+  }
+  warning.textContent = "";
+  const url = issueFormUrl("suggest-song.yml", `[Suggestion] ${artist} — ${title}`, {
+    artist,
+    title,
+    link: form.elements.link.value.trim(),
+    why: form.elements.why.value.trim()
+  });
+  window.open(url, "_blank", "noopener");
+});
+
+$("#correction-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const track = form.elements.track.value.trim();
+  const url = issueFormUrl("correction.yml", `[Correction] ${track}`, {
+    track,
+    problem: form.elements.problem.value.trim(),
+    fix: form.elements.fix.value.trim(),
+    evidence: form.elements.evidence.value.trim()
+  });
+  window.open(url, "_blank", "noopener");
+});
