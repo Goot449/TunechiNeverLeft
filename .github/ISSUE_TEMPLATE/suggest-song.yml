@@ -1,7 +1,6 @@
 name: Suggest the next song
 description: Suggest a Lil Wayne song for a future post in the journey, and let people vote with 👍.
 title: "[Suggestion] Artist — Song title"
-labels: ["song-suggestion"]
 body:
   - type: markdown
     attributes:

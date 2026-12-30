@@ -1,7 +1,6 @@
 name: Report a correction
 description: Report a wrong title, credit, date, or link in the track list.
 title: "[Correction] Track #… — what's wrong"
-labels: ["correction"]
 body:
   - type: markdown
     attributes:

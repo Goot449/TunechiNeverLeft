@@ -29,7 +29,7 @@ The track list lives in [`data/tracks.csv`](data/tracks.csv). Corrections includ
 5. Use `YYYY-MM-DD` dates.
 6. Only add Apple Music/YouTube links you have verified open the exact song. Prefer official artist, label, VEVO, or “- Topic” uploads on YouTube. Leave the field blank rather than guessing.
 7. In the pull request description, explain what changed and link your evidence: the Instagram reel, the official upload, or another reliable source.
-8. Open the pull request. The validation workflow checks the CSV structure, ordering, duplicate reels/links, and URL formats automatically.
+8. Open the pull request. Maintainers run `python3 scripts/validate_tracks.py` to check the CSV structure, ordering, duplicate reels/links, and URL formats before merging. If you can run it locally first, even better.
 
 ### What not to change in a correction PR
 

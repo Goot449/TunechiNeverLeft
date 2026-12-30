@@ -19,7 +19,7 @@ Open a [song suggestion](https://github.com/Goot449/TunechiNeverLeft/issues/new?
 
 ## Correct the track list
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). The short version: edit `data/tracks.csv`, keep the columns and series order intact, include evidence for link changes, and open a pull request. Automated validation runs on every pull request.
+See [CONTRIBUTING.md](CONTRIBUTING.md). The short version: edit `data/tracks.csv`, keep the columns and series order intact, include evidence for link changes, and open a pull request. Maintainers validate the CSV with `scripts/validate_tracks.py` before merging.
 
 ## Data
 
@@ -55,7 +55,7 @@ python3 scripts/validate_tracks.py
 
 ## Publishing
 
-GitHub Pages publishes the site through the workflow in `.github/workflows/pages.yml` whenever `main` changes.
+GitHub Pages publishes the site directly from the root of the `main` branch whenever it changes. In the repository settings, the Pages source should be **Deploy from a branch → `main` → `/ (root)`**.
 
 ---
 
