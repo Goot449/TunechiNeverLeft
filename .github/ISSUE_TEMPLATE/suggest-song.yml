@@ -1,0 +1,46 @@
+name: Suggest the next song
+description: Suggest a Lil Wayne song for a future post in the journey, and let people vote with 👍.
+title: "[Suggestion] Artist — Song title"
+labels: ["song-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        <!-- tunechi-suggestion -->
+        One song per suggestion, please. After submitting, people vote by adding a 👍 reaction to your issue — the website leaderboard ranks suggestions by those votes. Search existing suggestions first to avoid duplicates.
+  - type: input
+    id: artist
+    attributes:
+      label: Artist
+      placeholder: Lil Wayne feat. …
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Song title
+      placeholder: Song title
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the song (optional)
+      description: Apple Music, YouTube, or another reliable link so people can hear what you're suggesting.
+      placeholder: https://…
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this one?
+      description: What makes it a good fit for the journey? Era, feature, deep cut, story — anything that helps it stand out.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing suggestions and this song isn't already suggested.
+          required: true
+        - label: This song hasn't already appeared in the series track list.
+          required: true

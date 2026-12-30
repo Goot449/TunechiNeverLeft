@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Suggest the next song
+    url: https://github.com/Goot449/TunechiNeverLeft/issues/new?template=suggest-song.yml
+    about: Put a song on the board and let people vote with 👍.
+  - name: How to submit a correction PR
+    url: https://github.com/Goot449/TunechiNeverLeft/blob/main/CONTRIBUTING.md
+    about: Edit data/tracks.csv and open a pull request.

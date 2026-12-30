@@ -1,0 +1,37 @@
+name: Report a correction
+description: Report a wrong title, credit, date, or link in the track list.
+title: "[Correction] Track #… — what's wrong"
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If you're comfortable editing the CSV, a pull request against `data/tracks.csv` is even better — see CONTRIBUTING.md. Otherwise, report it here with evidence.
+  - type: input
+    id: track
+    attributes:
+      label: Track number and title
+      placeholder: "#45 — Put The Light On Me"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+      placeholder: The YouTube link opens a different song / the artist credit is missing a feature / …
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What's the correct information?
+      placeholder: Correct title, credit, date, or replacement link.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links that prove the fix — the Instagram reel, an official upload, Apple Music page, etc.
+    validations:
+      required: true

@@ -1,0 +1,335 @@
+const REPO = "Goot449/TunechiNeverLeft";
+const HEARD_KEY = "tunechi-never-left-heard-v1";
+
+let tracks = [];
+let activeFilter = "all";
+let heard = new Set(JSON.parse(localStorage.getItem(HEARD_KEY) || "[]"));
+
+const $ = (selector) => document.querySelector(selector);
+
+function parseCsv(text) {
+  const rows = [];
+  let row = [];
+  let field = "";
+  let quoted = false;
+
+  for (let i = 0; i < text.length; i += 1) {
+    const char = text[i];
+    const next = text[i + 1];
+
+    if (quoted) {
+      if (char === '"' && next === '"') {
+        field += '"';
+        i += 1;
+      } else if (char === '"') {
+        quoted = false;
+      } else {
+        field += char;
+      }
+    } else if (char === '"') {
+      quoted = true;
+    } else if (char === ",") {
+      row.push(field);
+      field = "";
+    } else if (char === "\n") {
+      row.push(field.replace(/\r$/, ""));
+      rows.push(row);
+      row = [];
+      field = "";
+    } else {
+      field += char;
+    }
+  }
+  if (field.length || row.length) {
+    row.push(field.replace(/\r$/, ""));
+    rows.push(row);
+  }
+
+  const [headers, ...records] = rows.filter((r) => r.some((value) => value.trim() !== ""));
+  return records.map((record) =>
+    Object.fromEntries(headers.map((header, index) => [header.trim(), (record[index] || "").trim()]))
+  );
+}
+
+function youtubeId(url) {
+  try {
+    const parsed = new URL(url);
+    if (parsed.hostname.includes("youtu.be")) return parsed.pathname.slice(1);
+    return parsed.searchParams.get("v");
+  } catch {
+    return null;
+  }
+}
+
+function formatDate(value) {
+  const date = new Date(`${value}T12:00:00`);
+  return Number.isNaN(date.getTime())
+    ? value
+    : date.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
+}
+
+function saveHeard() {
+  localStorage.setItem(HEARD_KEY, JSON.stringify([...heard]));
+}
+
+function renderStats() {
+  $("#stat-total").textContent = tracks.length;
+  $("#stat-youtube").textContent = tracks.filter((track) => track.youtube_url).length;
+  $("#stat-apple").textContent = tracks.filter((track) => track.apple_music_url).length;
+  $("#stat-heard").textContent = tracks.filter((track) => heard.has(track.instagram_url)).length;
+
+  const heardCount = tracks.filter((track) => heard.has(track.instagram_url)).length;
+  $("#progress-label").textContent = `${heardCount} of ${tracks.length} heard`;
+  $("#progress-bar").style.width = tracks.length ? `${(heardCount / tracks.length) * 100}%` : "0";
+
+  const latest = tracks[tracks.length - 1];
+  if (latest) {
+    $("#latest-track").innerHTML = `Latest addition: <strong>#${latest.position} ${latest.artist} — ${latest.title}</strong> · Posted ${formatDate(latest.date)}`;
+  }
+}
+
+function renderQueues() {
+  const container = $("#queues");
+  container.replaceChildren();
+
+  for (let start = 0; start < tracks.length; start += 50) {
+    const chunk = tracks.slice(start, start + 50);
+    const playable = chunk.filter((track) => youtubeId(track.youtube_url));
+    const skipped = chunk.filter((track) => !youtubeId(track.youtube_url));
+    const ids = playable.map((track) => youtubeId(track.youtube_url)).join(",");
+    const part = Math.floor(start / 50) + 1;
+
+    const link = document.createElement("a");
+    link.className = "queue-card";
+    link.href = `https://www.youtube.com/watch_videos?video_ids=${ids}`;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.innerHTML = `
+      <strong>Part ${part} · Tracks ${chunk[0].position}–${chunk[chunk.length - 1].position}</strong>
+      <span>${playable.length} videos in series order</span>
+      ${skipped.length ? `<small>Skipped, no YouTube link yet: ${skipped.map((track) => `#${track.position} ${track.title}`).join(", ")}</small>` : "<small>Every track in this part is included.</small>"}
+    `;
+    container.append(link);
+  }
+}
+
+function matchesFilter(track) {
+  const query = $("#search").value.trim().toLowerCase();
+  const haystack = `${track.title} ${track.artist}`.toLowerCase();
+  if (query && !haystack.includes(query)) return false;
+
+  switch (activeFilter) {
+    case "apple": return Boolean(track.apple_music_url);
+    case "youtube": return Boolean(track.youtube_url);
+    case "none": return !track.apple_music_url && !track.youtube_url;
+    case "heard": return heard.has(track.instagram_url);
+    case "unheard": return !heard.has(track.instagram_url);
+    default: return true;
+  }
+}
+
+function trackLink(label, href) {
+  const link = document.createElement("a");
+  link.textContent = label;
+  link.href = href;
+  link.target = "_blank";
+  link.rel = "noopener";
+  return link;
+}
+
+function renderTracks() {
+  const list = $("#track-list");
+  const visible = tracks.filter(matchesFilter);
+  list.replaceChildren();
+
+  for (const track of visible) {
+    const item = document.createElement("li");
+    item.className = `track${heard.has(track.instagram_url) ? " heard" : ""}`;
+    item.id = `track-${track.position}`;
+    item.dataset.instagramUrl = track.instagram_url;
+
+    const position = document.createElement("div");
+    position.className = "position";
+    position.textContent = track.position;
+
+    const body = document.createElement("div");
+    const title = document.createElement("h3");
+    title.className = "track-title";
+    title.textContent = track.title;
+    const meta = document.createElement("p");
+    meta.className = "track-meta";
+    meta.textContent = `${track.artist} · Posted ${formatDate(track.date)}`;
+    const links = document.createElement("div");
+    links.className = "track-links";
+    if (track.apple_music_url) links.append(trackLink("Apple Music", track.apple_music_url));
+    if (track.youtube_url) links.append(trackLink("YouTube", track.youtube_url));
+    if (!track.apple_music_url && !track.youtube_url) {
+      const none = document.createElement("span");
+      none.className = "no-link";
+      none.textContent = "No confident Apple Music/YouTube link yet";
+      links.append(none);
+    }
+    links.append(trackLink("Instagram reel", track.instagram_url));
+    body.append(title, meta, links);
+
+    const label = document.createElement("label");
+    label.className = "heard-control";
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.checked = heard.has(track.instagram_url);
+    checkbox.addEventListener("change", () => {
+      if (checkbox.checked) heard.add(track.instagram_url);
+      else heard.delete(track.instagram_url);
+      saveHeard();
+      renderStats();
+      renderTracks();
+    });
+    label.append(checkbox, document.createTextNode("Heard"));
+
+    item.append(position, body, label);
+    list.append(item);
+  }
+
+  $("#result-count").textContent = `Showing ${visible.length} of ${tracks.length} tracks`;
+  $("#empty-state").hidden = visible.length !== 0;
+  renderStats();
+}
+
+async function renderSuggestions() {
+  const container = $("#suggestions");
+  try {
+    const response = await fetch(
+      `https://api.github.com/repos/${REPO}/issues?state=open&per_page=100&sort=created&direction=desc`,
+      { headers: { Accept: "application/vnd.github+json" } }
+    );
+    if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
+    const issues = await response.json();
+    const suggestions = issues
+      .filter((issue) => !issue.pull_request)
+      .filter((issue) =>
+        issue.title.startsWith("[Suggestion]") ||
+        (issue.body || "").includes("<!-- tunechi-suggestion -->") ||
+        (issue.labels || []).some((label) => label.name === "song-suggestion")
+      )
+      .map((issue) => ({
+        ...issue,
+        votes: issue.reactions?.["+1"] || 0,
+        cleanTitle: issue.title.replace(/^\[Suggestion\]\s*/i, "")
+      }))
+      .sort((a, b) => b.votes - a.votes || new Date(b.created_at) - new Date(a.created_at));
+
+    container.replaceChildren();
+    if (!suggestions.length) {
+      const empty = document.createElement("p");
+      empty.className = "muted";
+      empty.textContent = "No open suggestions yet. Be the first to put a song on the board.";
+      container.append(empty);
+      return;
+    }
+
+    for (const suggestion of suggestions) {
+      const link = document.createElement("a");
+      link.className = "suggestion";
+      link.href = suggestion.html_url;
+      link.target = "_blank";
+      link.rel = "noopener";
+
+      const text = document.createElement("div");
+      const title = document.createElement("strong");
+      title.textContent = suggestion.cleanTitle;
+      const meta = document.createElement("span");
+      meta.textContent = `Suggested by @${suggestion.user.login} · Tap to vote with 👍 on GitHub`;
+      text.append(title, meta);
+
+      const votes = document.createElement("div");
+      votes.className = "votes";
+      const count = document.createElement("b");
+      count.textContent = suggestion.votes;
+      const label = document.createElement("span");
+      label.textContent = suggestion.votes === 1 ? "vote" : "votes";
+      votes.append(count, label);
+
+      link.append(text, votes);
+      container.append(link);
+    }
+  } catch (error) {
+    container.innerHTML = `<p class="muted">Couldn't load the leaderboard from GitHub right now. You can still <a href="https://github.com/${REPO}/issues" target="_blank" rel="noopener">browse and vote on suggestions on GitHub</a>.</p>`;
+  }
+}
+
+async function init() {
+  try {
+    const response = await fetch("data/tracks.csv");
+    if (!response.ok) throw new Error(`Track data returned ${response.status}`);
+    tracks = parseCsv(await response.text())
+      .map((track) => ({ ...track, position: Number(track.position) }))
+      .sort((a, b) => a.position - b.position);
+    renderQueues();
+    renderTracks();
+  } catch (error) {
+    $("#result-count").textContent = "Couldn't load the track list. Please refresh, or check the data file on GitHub.";
+  }
+  renderSuggestions();
+}
+
+$("#search").addEventListener("input", renderTracks);
+document.querySelectorAll("[data-filter]").forEach((button) => {
+  button.addEventListener("click", () => {
+    activeFilter = button.dataset.filter;
+    document.querySelectorAll("[data-filter]").forEach((item) =>
+      item.classList.toggle("active", item === button)
+    );
+    renderTracks();
+  });
+});
+$("#next-unheard").addEventListener("click", () => {
+  const next = tracks.find((track) => !heard.has(track.instagram_url));
+  if (!next) return;
+  activeFilter = "all";
+  $("#search").value = "";
+  document.querySelectorAll("[data-filter]").forEach((item) =>
+    item.classList.toggle("active", item.dataset.filter === "all")
+  );
+  renderTracks();
+  document.querySelector(`#track-${next.position}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+});
+
+$("#export-progress").addEventListener("click", () => {
+  const payload = {
+    format: "tunechi-never-left-progress-v1",
+    exportedAt: new Date().toISOString(),
+    heardInstagramUrls: [...heard]
+  };
+  const url = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "tunechi-never-left-progress.json";
+  link.click();
+  URL.revokeObjectURL(url);
+});
+
+$("#import-progress").addEventListener("change", async (event) => {
+  const [file] = event.target.files;
+  if (!file) return;
+  try {
+    const payload = JSON.parse(await file.text());
+    const urls = Array.isArray(payload) ? payload : payload.heardInstagramUrls;
+    if (!Array.isArray(urls)) throw new Error("Unrecognized progress file");
+    heard = new Set(urls.filter((url) => typeof url === "string"));
+    saveHeard();
+    renderTracks();
+  } catch {
+    alert("That progress file couldn't be imported.");
+  } finally {
+    event.target.value = "";
+  }
+});
+
+$("#reset-progress").addEventListener("click", () => {
+  if (!confirm("Reset your heard checkmarks on this browser?")) return;
+  heard = new Set();
+  saveHeard();
+  renderTracks();
+});
+
+init();

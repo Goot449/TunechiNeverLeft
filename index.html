@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tunechi Never Left — Lil Wayne Journey</title>
+  <meta name="description" content="Every song from @justjoshgreer's Lil Wayne journey, in series order, with Apple Music, YouTube, and Instagram links. Suggest and vote on what should come next.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">@justjoshgreer · Lil Wayne journey</p>
+    <h1>Tunechi<br>Never Left</h1>
+    <p class="lede">Every song from the series, in the order Josh posted it. Play the whole run, track what you've heard, vote on what should come next, and fix anything we got wrong.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="#tracks">Start listening</a>
+      <a class="button" href="https://github.com/Goot449/TunechiNeverLeft/issues/new?template=suggest-song.yml" target="_blank" rel="noopener">Suggest the next song</a>
+      <a class="button ghost" href="https://github.com/Goot449/TunechiNeverLeft/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Submit a correction</a>
+    </div>
+    <dl class="stats" aria-label="Playlist statistics">
+      <div><dt id="stat-total">—</dt><dd>tracks</dd></div>
+      <div><dt id="stat-youtube">—</dt><dd>on YouTube</dd></div>
+      <div><dt id="stat-apple">—</dt><dd>on Apple Music</dd></div>
+      <div><dt id="stat-heard">0</dt><dd>heard by you</dd></div>
+    </dl>
+    <p id="latest-track" class="latest-track"></p>
+  </header>
+
+  <main>
+    <section class="panel" aria-labelledby="queues-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Play it straight through</p>
+          <h2 id="queues-heading">YouTube queues</h2>
+        </div>
+        <p>YouTube caps a queue link at 50 videos, so the series is split into parts. Tracks without a confident YouTube link are skipped in the queue and called out below.</p>
+      </div>
+      <div id="queues" class="queue-grid"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="vote-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">What should Josh post next?</p>
+          <h2 id="vote-heading">Vote on the next song</h2>
+        </div>
+        <p>Suggestions live as GitHub issues. Tap a suggestion and add a 👍 reaction to vote — one vote per GitHub account. The leaderboard below updates from GitHub.</p>
+      </div>
+      <div id="suggestions" class="suggestions" aria-live="polite">
+        <p class="muted">Loading suggestions from GitHub…</p>
+      </div>
+      <a class="button primary" href="https://github.com/Goot449/TunechiNeverLeft/issues/new?template=suggest-song.yml" target="_blank" rel="noopener">Suggest a song</a>
+    </section>
+
+    <section id="tracks" class="panel" aria-labelledby="tracks-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Series order</p>
+          <h2 id="tracks-heading">The journey</h2>
+        </div>
+        <div class="progress-wrap">
+          <p id="progress-label">0 heard</p>
+          <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+          <button id="next-unheard" class="button small" type="button">Jump to next unheard</button>
+          <div class="progress-actions">
+            <button id="export-progress" class="button small ghost" type="button">Export progress</button>
+            <label class="button small ghost" for="import-progress">Import progress</label>
+            <input id="import-progress" type="file" accept="application/json,.json" hidden>
+            <button id="reset-progress" class="button small ghost" type="button">Reset</button>
+          </div>
+          <p class="progress-note">Your checkmarks are saved in this browser, so each visitor tracks their own run. Export them to move to another device.</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <label class="search">
+          <span class="sr-only">Search tracks</span>
+          <input id="search" type="search" placeholder="Search title or artist…" autocomplete="off">
+        </label>
+        <div class="filters" role="group" aria-label="Filter tracks">
+          <button type="button" data-filter="all" class="active">All</button>
+          <button type="button" data-filter="apple">Apple Music</button>
+          <button type="button" data-filter="youtube">YouTube</button>
+          <button type="button" data-filter="none">No link yet</button>
+          <button type="button" data-filter="unheard">Unheard</button>
+          <button type="button" data-filter="heard">Heard</button>
+        </div>
+      </div>
+
+      <p id="result-count" class="muted" aria-live="polite"></p>
+      <ol id="track-list" class="track-list"></ol>
+      <p id="empty-state" class="muted" hidden>No tracks match that search/filter.</p>
+    </section>
+
+    <section class="panel contribute" aria-labelledby="contribute-heading">
+      <p class="eyebrow">Help keep it accurate</p>
+      <h2 id="contribute-heading">Corrections welcome</h2>
+      <p>Wrong title, wrong link, a better official upload, or a track we missed? The track list is a plain CSV in the repo — edit <code>data/tracks.csv</code> and open a pull request. Automated checks validate the format, links, duplicates, and ordering before anything merges.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="https://github.com/Goot449/TunechiNeverLeft/edit/main/data/tracks.csv" target="_blank" rel="noopener">Edit the track data</a>
+        <a class="button" href="https://github.com/Goot449/TunechiNeverLeft/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">How to contribute</a>
+        <a class="button ghost" href="https://github.com/Goot449/TunechiNeverLeft/issues/new?template=correction.yml" target="_blank" rel="noopener">Report a correction instead</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Fan-made index of @justjoshgreer's Lil Wayne journey. Not affiliated with Lil Wayne, Young Money, Apple Music, YouTube, or Instagram. Links go to the original posts and uploads.</p>
+    <p><a href="https://github.com/Goot449/TunechiNeverLeft" target="_blank" rel="noopener">Source on GitHub</a></p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
