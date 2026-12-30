@@ -378,7 +378,7 @@ $("#suggestion-form").addEventListener("submit", (event) => {
   warning.textContent = "";
   const url = issueFormUrl("suggest-song.yml", `[Suggestion] ${artist} — ${title}`, {
     artist,
-    title,
+    song_title: title,
     link: form.elements.link.value.trim(),
     why: form.elements.why.value.trim()
   });
