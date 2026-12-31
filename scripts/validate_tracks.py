@@ -2,8 +2,14 @@
 """Validate data/tracks.csv for Tunechi Never Left.
 
 Checks the structure contributors are most likely to break in a correction PR:
-header/columns, sequential positions, ISO dates in series order, required
-fields, duplicate Instagram reels, and Apple Music / YouTube URL shapes.
+header/columns, sequential positions, Josh's series numbering, ISO dates in
+series order, required fields, duplicate Instagram reels, and Apple Music /
+YouTube URL shapes.
+
+Numbering: `position` is the internal sequential order (1, 2, 3, …) with no
+gaps. `series_number` is the number Josh shows on screen, which matches
+position through #46, then has a bonus entry at 46.5 ("Damn I'm Cold"), so
+every later track's series_number is position − 1.
 """
 
 import csv
@@ -16,6 +22,7 @@ from urllib.parse import parse_qs, urlparse
 CSV_PATH = Path(__file__).resolve().parent.parent / "data" / "tracks.csv"
 EXPECTED_HEADER = [
     "position",
+    "series_number",
     "date",
     "title",
     "artist",
@@ -64,6 +71,21 @@ def main() -> int:
             position = None
         if position is not None and position != index:
             errors.append(f"{where}: expected position {index}, got {position}")
+
+        # Josh's on-screen number: matches position through 46, the bonus
+        # "Damn I'm Cold" entry is 46.5, then position - 1 from 48 on.
+        if index <= 46:
+            expected_series = str(index)
+        elif index == 47:
+            expected_series = "46.5"
+        else:
+            expected_series = str(index - 1)
+        series_number = (row.get("series_number") or "").strip()
+        if series_number != expected_series:
+            errors.append(
+                f"{where}: expected series_number {expected_series}, "
+                f"got {series_number!r}"
+            )
 
         try:
             posted = date.fromisoformat(row["date"])
@@ -136,8 +158,9 @@ def main() -> int:
         if not row["apple_music_url"].strip() and not row["youtube_url"].strip()
     )
     album_count = sum(1 for row in rows if row["album"].strip())
+    latest_series = rows[-1]["series_number"].strip() if rows else "—"
     print(
-        f"OK: {len(rows)} tracks · {youtube_count} YouTube · "
+        f"OK: {len(rows)} tracks · up to #{latest_series} · {youtube_count} YouTube · "
         f"{apple_count} Apple Music · {album_count} with album/mixtape · "
         f"{no_link_count} with no confident link yet"
     )

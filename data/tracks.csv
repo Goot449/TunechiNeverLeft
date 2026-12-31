@@ -1,148 +1,149 @@
-position,date,title,artist,album,instagram_url,apple_music_url,youtube_url
-1,2026-08-28,Zoo,Lil Wayne feat. Mack Maine,,https://www.instagram.com/reel/DcmOtJNPFgY/,,https://www.youtube.com/watch?v=VKm_CVpIh38
-2,2026-08-28,SportsCenter,Lil Wayne,Dedication 2 (2006),https://www.instagram.com/reel/DcmW-e0Bre9/,,https://www.youtube.com/watch?v=PiOfOnTFA_M
-3,2026-08-28,Rap Cemetery,Lil Wayne feat. Juelz Santana,,https://www.instagram.com/reel/DcmtshVx5Sw/,,
-4,2026-08-28,Inkredible,Trae Tha Truth feat. Lil Wayne & Rick Ross,,https://www.instagram.com/reel/Dcm_x8YRqWw/,https://music.apple.com/us/album/inkredible-feat-lil-wayne-rick-ross/898604612?i=898604616&uo=4,https://www.youtube.com/watch?v=lSNltEIqOpg
-5,2026-08-29,I Told Y'all,Lil Wayne,,https://www.instagram.com/reel/DcoHSdxRGvl/,,https://www.youtube.com/watch?v=BQTMlSkX1RQ
-6,2026-08-29,Ask Them Hoes,Lil Wayne,,https://www.instagram.com/reel/DcoSgtRBM7S/,,https://www.youtube.com/watch?v=07_25S94FJg
-7,2026-08-29,Donks,Lil Wayne,Lil Weezy Ana Vol. 1 (2006),https://www.instagram.com/reel/Dcoqaigx5aV/,,https://www.youtube.com/watch?v=V73Kldw6DoY
-8,2026-08-29,Hot Shit,Juelz Santana & Lil Wayne,Blow (2006),https://www.instagram.com/reel/DcpYRMNgQjs/,,https://www.youtube.com/watch?v=Cz6V3_jVy1Q
-9,2026-08-29,30 Minutes From New Orleans,Lil Wayne,,https://www.instagram.com/reel/DcppPfqgfrw/,https://music.apple.com/us/song/30-minutes-to-orleans/447831269,https://www.youtube.com/watch?v=VbDJGnOknsQ
-10,2026-08-30,Crying Out For Me,Lil Wayne,,https://www.instagram.com/reel/DcrHiVexm44/,,https://www.youtube.com/watch?v=3W-1Z3nwETU
-11,2026-08-30,Smoke Sum,Curren$y feat. Lil Wayne,Verde Terrace (2011),https://www.instagram.com/reel/DcrWXmPvsuT/,,https://www.youtube.com/watch?v=DWUq37z2DoM
-12,2026-08-30,New Slaves,Lil Wayne,Dedication 5 (2013),https://www.instagram.com/reel/DcrmAfcxDRf/,,https://www.youtube.com/watch?v=soLKQBy-KpA
-13,2026-08-31,Yes,Lil Wayne feat. Pharrell,,https://www.instagram.com/reel/DctZb9YxqJh/,,https://www.youtube.com/watch?v=LPMPfQVY8gY
-14,2026-08-31,Look At Me Now,Chris Brown feat. Lil Wayne & Busta Rhymes,F.A.M.E. (2011),https://www.instagram.com/reel/DcttlK6RwNH/,https://music.apple.com/us/song/look-at-me-now-feat-lil-wayne-busta-rhymes/422045110,https://www.youtube.com/watch?v=8gyLR4NfMiI
-15,2026-08-31,Swagger,Lil Wayne,,https://www.instagram.com/reel/DcuGzZHR9_h/,,https://www.youtube.com/watch?v=TN4rnM0gu2A
-16,2026-08-31,Alphabet Bitches,Lil Wayne,,https://www.instagram.com/reel/DculvTqRHns/,,https://www.youtube.com/watch?v=qAnnfXgxXVo
-17,2026-09-01,Moment Of Clarity,Lil Wayne,The Prefix (2004),https://www.instagram.com/reel/Dcwf7H7vNLK/,,https://www.youtube.com/watch?v=neLy9bDNJ1I
-18,2026-09-01,David Banner,Lil Wayne,Lil Weezy Ana Vol. 1 (2006),https://www.instagram.com/reel/Dcwq7OVxn1w/,,https://www.youtube.com/watch?v=xa2ujJYnoFU
-19,2026-09-01,Demolition Freestyle P. 2,Lil Wayne & Gudda Gudda,Guddaville (2009),https://www.instagram.com/reel/DcxAE5wx169/,,https://www.youtube.com/watch?v=giqsfc_LnDs
-20,2026-09-02,Boom,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/Dcy3aOgxSYy/,https://music.apple.com/gb/album/da-drought-3/1829406765,https://www.youtube.com/watch?v=QXS_HOUQR-o
-21,2026-09-02,Famous,Lil Wayne,Tha Carter V (2018),https://www.instagram.com/reel/DczM-N9R7Rk/,https://music.apple.com/us/album/famous-feat-reginae-carter/1532439763?i=1532441649&uo=4,https://www.youtube.com/watch?v=_JXaLH82CH4
-22,2026-09-02,Million Dollar Baby,Lil Wayne,,https://www.instagram.com/reel/DczuNoxRKD6/,,https://www.youtube.com/watch?v=pMJKVD4Vdug
-23,2026-09-03,Cannon,Lil Wayne,Dedication 2 (2006),https://www.instagram.com/reel/Dc1r6kPTI6w/,https://music.apple.com/nz/song/cannon-feat-freeway/906216593,https://www.youtube.com/watch?v=M4Lt-jkXHvs
-24,2026-09-03,Ain't That A Bitch,Lil Wayne,Tha Carter (2004),https://www.instagram.com/reel/Dc15Q7YRnNA/,https://music.apple.com/us/album/aint-that-a-bitch/1440745644?i=1440745915&uo=4,https://www.youtube.com/watch?v=NqreZS0k3dk
-25,2026-09-04,Hawaii 5.0,Lil Wayne,,https://www.instagram.com/reel/Dc3_LyrRSxn/,,https://www.youtube.com/watch?app=desktop&v=YY2OkACOhRI
-26,2026-09-04,Run This Town,Lil Wayne,No Ceilings (2009),https://www.instagram.com/reel/Dc43KjlxyoJ/,,https://www.youtube.com/watch?v=istS-xTtcoY
-27,2026-09-05,Where You At,Lil Wayne,500 Degreez (2002),https://www.instagram.com/reel/Dc6MOFBRpoQ/,https://music.apple.com/us/album/where-you-at/1443531908?i=1443532141,https://www.youtube.com/watch?v=YaUlRexKdVc
-28,2026-09-05,Unstoppable,Drake feat. Lil Wayne,So Far Gone (2009),https://www.instagram.com/reel/Dc7TxqMRdWh/,https://music.apple.com/us/album/unstoppable-feat-santigold-lil-wayne/1453336206?i=1453336217&uo=4,https://www.youtube.com/watch?v=SLHKNgttzj8
-29,2026-09-06,Fuck A Nigga Thank,Kid Kid feat. Lil Wayne,Where Is Kidd Kidd? (2009),https://www.instagram.com/reel/Dc9Q0zqTmjQ/,,https://www.youtube.com/watch?v=8QfPFY6n6mA
-30,2026-09-06,Renegade,Kid Kid & Lil Wayne,SQ4 (2002),https://www.instagram.com/reel/Dc9-4kqRWG6/,,https://www.youtube.com/watch?v=IXBaqtJJT2k
-31,2026-09-07,Drip,Young Joc feat. Lil Wayne,,https://www.instagram.com/reel/DdAbnq6Ra0E/,,https://www.youtube.com/watch?v=5AVrfp4aR30
-32,2026-09-07,Oops,Lil Wayne,,https://www.instagram.com/reel/DdAlXb3Rzkw/,https://music.apple.com/us/album/oops/1556126581?i=1556126838&uo=4,https://www.youtube.com/watch?v=hKpsAtr0Zm4
-33,2026-09-08,Yeahhh,Lil Wayne,,https://www.instagram.com/reel/DdDJZtzRlRp/,,https://www.youtube.com/watch?v=7aaB1cR97-4
-34,2026-09-08,In The Morning,Lil Wayne,,https://www.instagram.com/reel/DdDQsr6RD67/,,https://www.youtube.com/watch?v=xmZneSj5Rhc
-35,2026-09-09,The Other Side,Lil Wayne,Dedication 3 (2008),https://www.instagram.com/reel/DdFkKhUxuT3/,,https://www.youtube.com/watch?v=gyg5caYzYSI
-36,2026-09-09,I Feel Like Dying,Lil Wayne,,https://www.instagram.com/reel/DdFtrU-xbiN/,,https://www.youtube.com/watch?v=Uu9Uywc7Kr8
-37,2026-09-10,Pussy Money Weed,Lil Wayne,,https://www.instagram.com/reel/DdIRnHZglZM/,,https://www.youtube.com/watch?v=aUkh_aOIL2Y
-38,2026-09-12,Believer,Imagine Dragons feat. Lil Wayne,,https://www.instagram.com/reel/DdMcnqqR-j_/,https://music.apple.com/us/album/believer/1411625594?i=1411628233&uo=4,https://www.youtube.com/watch?v=BKVIyxQfrJc
-39,2026-09-12,Sorry 4 The Wait,Lil Wayne,Sorry 4 the Wait (2011),https://www.instagram.com/reel/DdMpdjyRET3/,https://music.apple.com/us/album/sorry-4-the-wait/1605046476,https://www.youtube.com/watch?v=e_fZbUpGplA
-40,2026-09-14,Thinking To Myself,Lil Wayne feat. Gudda Gudda,Where Is Kidd Kidd? (2009),https://www.instagram.com/reel/DdR7ybrvXV_/,,https://www.youtube.com/watch?v=TZbEg0UdBTo
-41,2026-09-15,Georgia Bush,Lil Wayne feat. Gudda Gudda,Dedication 2 (2006),https://www.instagram.com/reel/DdVJGhGxTAM/,,https://www.youtube.com/watch?v=wkA3p3YqH9U
-42,2026-09-16,Ether,Lil Wayne,SQ1 (2002),https://www.instagram.com/reel/DdW33gSxeTj/,,https://www.youtube.com/watch?v=65lZinMopME
-43,2026-09-17,Watch My Shoes,Lil Wayne,No Ceilings (2009),https://www.instagram.com/reel/DdY7jbwRn3G/,https://music.apple.com/us/album/shoes/1528649764?i=1528650157&at=11l4DB&uo=4,https://www.youtube.com/watch?v=2JqHU-NXNuY
-44,2026-09-18,Motivation,Kelly Rowland feat. Lil Wayne,Here I Am (2011),https://www.instagram.com/reel/DdcvjCbR5v3/,https://music.apple.com/us/album/motivation-feat-lil-wayne/1443125118?i=1443125346&uo=4,https://www.youtube.com/watch?v=s1XozsBN5Z4
-45,2026-09-19,Put The Light On Me,Lil Wayne,,https://www.instagram.com/reel/DdfGEOvxFAt/,https://music.apple.com/us/album/put-the-light-on-me/462936168?i=462936170&uo=4,
-46,2026-09-20,Brand New,Lil Wayne,Hit Me When U Leave the Klub: The Playlist (2023),https://www.instagram.com/reel/Ddhy6X4RP5l/,https://music.apple.com/us/album/brand-new/1709610929?i=1709610931&uo=4,https://www.youtube.com/watch?v=tnrAmSV9Ulw
-47,2026-09-20,Damn I'm Cold,Bun B feat. Lil Wayne,II Trill (2008),https://www.instagram.com/reel/Ddh8ERVxpuF/,https://music.apple.com/za/song/damn-im-cold/1813079430,https://www.youtube.com/watch?v=YyR1eWHC7Mc
-48,2026-09-21,Showtime,Lil Wayne,,https://www.instagram.com/reel/DdjfYKHRrIY/,,https://www.youtube.com/watch?v=BwN2YaxnLlE
-49,2026-09-21,C.O.L.O.U.R.S,Lil Wayne,Can't Tell Me Nothing: The Official Mixtape (2007),https://www.instagram.com/reel/Ddj5Y__vsPp/,,https://www.youtube.com/watch?v=bUfBGXXJvds
-50,2026-09-21,Demolition Pt. 1,Gudda Gudda & Lil Wayne,Guddaville (2009),https://www.instagram.com/reel/DdkoTTpxl3p/,,https://www.youtube.com/watch?v=RMR7_E2VWIA
-51,2026-09-22,Hit'em Up,Lil Wayne,Tha Carter II (2005),https://www.instagram.com/reel/DdmBE9ux4qb/,https://music.apple.com/us/album/hit-em-up/1443918957?i=1443919968&uo=4,https://www.youtube.com/watch?v=xr3HQJrlVOM
-52,2026-09-22,Fuck Tha World,Lil Wayne,Tha Block Is Hot (1999),https://www.instagram.com/reel/Ddm0dHeRcdD/,https://music.apple.com/us/album/f-tha-world/1440757472?i=1440758029,https://www.youtube.com/watch?v=XwUNmxlN_m0
-53,2026-09-23,Something You Forgot,Lil Wayne,,https://www.instagram.com/reel/Ddo59Q1xQ7c/,,https://www.youtube.com/watch?v=P1LeXLsvoHI
-54,2026-09-24,La La La,Lil Wayne,Tha Carter III (2008),https://www.instagram.com/reel/Ddq52WQRS9F/,https://music.apple.com/ph/song/la-la-feat-brisco-busta-rhymes/1440737350,https://www.youtube.com/watch?v=LTqidwHIzDw
-55,2026-09-24,Stand Up,T.I. feat. Lil Wayne,Urban Legend (2004),https://www.instagram.com/reel/DdsUm3aRD8Z/,https://music.apple.com/us/album/stand-up-feat-trick-daddy-lil-jon-lil-wayne/1258952771?i=1258952995&uo=4,https://www.youtube.com/watch?v=rIsG7ZvakD4
-56,2026-09-25,Prostitute Flange,Lil Wayne,,https://www.instagram.com/reel/DduzJLtRlVa/,,https://www.youtube.com/watch?v=i6tI6G32xEU
-57,2026-09-26,Me And My Drank,Lil Wayne,6 O'Clock Worldwide (2009),https://www.instagram.com/reel/DdwsAytIdC6/,https://music.apple.com/us/album/me-and-my-drink-feat-lil-wayne-short-dawg/343924786?i=343925102,https://www.youtube.com/watch?v=x0ZNo8jEzeM
-58,2026-09-27,With You,Lil Wayne feat. Drake,I Am Not a Human Being (2010),https://www.instagram.com/reel/DdzXLEIT-ed/,https://music.apple.com/us/album/with-you-feat-drake/1443110837?i=1443110845&uo=4,https://www.youtube.com/watch?v=c4Y5KE5DFDM
-59,2026-09-28,I Know The Future,Lil Wayne,,https://www.instagram.com/reel/Dd1VPHSxZh_/,,https://www.youtube.com/watch?v=fFhhiWJcGHc
-60,2026-09-28,Bad Side,Juelz Santana & Lil Wayne,,https://www.instagram.com/reel/Dd1qYWDRPHp/,,https://www.youtube.com/watch?v=0TVcxjF9xec
-61,2026-09-29,With One Arm,Juelz Santana & Lil Wayne,,https://www.instagram.com/reel/Dd3w6rRtiEd/,,https://www.youtube.com/watch?v=GtIGd8oWvyM
-62,2026-09-30,I'm A Beast,Lil Wayne,,https://www.instagram.com/reel/Dd6414PRuYc/,,https://www.youtube.com/watch?v=oarR_cXsRSo
-63,2026-10-01,Mike Tyson Flow,Lil Wayne,Louisianimal (2008),https://www.instagram.com/reel/Dd86MmFxhaT/,,https://www.youtube.com/watch?v=0ZHU4IMh888
-64,2026-10-02,Live From The 504,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/Dd_4TqGRYGE/,,https://www.youtube.com/watch?v=2ovA7ZkB0j4
-65,2026-10-03,Beat Without Bass,Lil Wayne,Blame It on the Henny (2008),https://www.instagram.com/reel/DeDqGRJxiTS/,,https://www.youtube.com/watch?v=me6WdfMY4Wk
-66,2026-10-04,Soo Woo,The Game feat. Lil Wayne,Purp & Patron (2011),https://www.instagram.com/reel/DeF7YUNRXYA/,,https://www.youtube.com/watch?v=xpJGOuyc3vk
-67,2026-10-05,Red Rum,Lil Wayne,,https://www.instagram.com/reel/DeHXY3GRRs7/,,https://www.youtube.com/watch?v=l-4H7z9LIdM
-68,2026-10-06,Playing With Fire,Lil Wayne,Tha Carter III (2008),https://www.instagram.com/reel/DeJ6nUqxCpz/,,https://www.youtube.com/watch?v=ssdfdpjZ4I8
-69,2026-10-07,Gossip,Lil Wayne,The Leak (2007),https://www.instagram.com/reel/DeM5DdCRFRc/,https://music.apple.com/us/album/gossip/1440743370?i=1440743375&uo=4,https://www.youtube.com/watch?v=0sNTQo_uAOs
-70,2026-10-08,Rewind,Juelz Santana & Lil Wayne,Blow (2006),https://www.instagram.com/reel/DePRpFhRwyI/,,https://www.youtube.com/watch?v=_qRs_RhJfn0
-71,2026-10-08,BM JR,Lil Wayne,Tha Carter (2004),https://www.instagram.com/reel/DeQNtUaRmgZ/,https://music.apple.com/us/album/bm-j-r/1440745644?i=1440745813&uo=4,https://www.youtube.com/watch?v=q9W0lhsdyp4
-72,2026-10-10,Marvin's Room,Lil Wayne,Sorry 4 the Wait (2011),https://www.instagram.com/reel/DeUqbZKR7YQ/,,https://www.youtube.com/watch?v=PB25sxSM5IM
-73,2026-10-11,Suck It Or Not,Cam'ron feat. Lil Wayne,Killa Season (2006),https://www.instagram.com/reel/DeXWze_CL6T/,https://music.apple.com/us/album/touch-it-or-not-feat-lil-wayne/1406845309?i=1406846816,https://www.youtube.com/watch?v=jMtoNW434yQ
-74,2026-10-12,Ignorant Shit,Drake feat. Lil Wayne,So Far Gone (2009),https://www.instagram.com/reel/DeZpT_ExStT/,https://music.apple.com/cv/song/ignant-shit-feat-lil-wayne/1452017949,https://www.youtube.com/watch?v=r3fLQjpM7vg
-75,2026-10-14,Gettin' Some Head,Lil Wayne,Dedication 2 (2006),https://www.instagram.com/reel/DeekgluRsnT/,,https://www.youtube.com/watch?v=RYiweS-PB3E
-76,2026-10-15,I'm On It,Tyga feat. Lil Wayne,Fan of a Fan (2010),https://www.instagram.com/reel/DeiMTX9xqJD/,https://music.apple.com/us/album/im-on-it-feat-lil-wayne/1445139822?i=1445139825&uo=4,https://www.youtube.com/watch?v=bBKMsSAFOqM
-77,2026-10-15,New Orleans Maniac,Gudda Gudda & Lil Wayne,,https://www.instagram.com/reel/DeiUZvyRO4O/,,https://www.youtube.com/watch?v=WW4csthfuEw
-78,2026-10-16,Type Of Way,T.I. & Lil Wayne,Dedication 5 (2013),https://www.instagram.com/reel/Dek5cp7R0yp/,,https://www.youtube.com/watch?v=WdZpaJmWUEU
-79,2026-10-17,Miss Me,Drake feat. Lil Wayne,Thank Me Later (2010),https://www.instagram.com/reel/DenrkzxRY96/,https://music.apple.com/us/album/miss-me-feat-lil-wayne/1440788780?i=1440789219&uo=4,https://www.youtube.com/watch?v=QP5LacYtljM
-80,2026-10-18,Whip It,Lil Wayne,Tha Carter III (2008),https://www.instagram.com/reel/Deo3un0xusD/,https://music.apple.com/gb/song/whip-it/1445140562,https://www.youtube.com/watch?v=j3Sy47RG5-U
-81,2026-10-19,Army Gunz,Birdman & Lil Wayne,"Like Father, Like Son (2006)",https://www.instagram.com/reel/Desg0HjxVmi/,https://music.apple.com/us/album/army-gunz/1452863859?i=1452864467&uo=4,https://www.youtube.com/watch?v=d6Yyehm24Mo
-82,2026-10-20,I'm Way More Fly Than You,Lil Wayne feat. Jazze Pha,Tha Carter (2004),https://www.instagram.com/reel/DeuvA6ux5an/,https://music.apple.com/bz/album/tha-carter/1807815955,https://www.youtube.com/watch?v=V1I0X4jn5JM
-83,2026-10-21,Best Of Me Free,Lil Wayne,SQ4 (2002),https://www.instagram.com/reel/Dexnxj0RGe-/,,https://www.youtube.com/watch?v=2oK-OqFK6sk
-84,2026-10-27,Fuckin' Problems,Lil Wayne,Dedication 5 (2013),https://www.instagram.com/reel/DfAgh9VCNuy/,,https://www.youtube.com/watch?v=jvEKA93wDyQ
-85,2026-10-28,FuckWitMeYouKnowIGotIt,Lil Wayne,Dedication 5 (2013),https://www.instagram.com/reel/DfDvLMCx8W0/,,https://www.youtube.com/watch?v=U8mb1lrR5W4
-86,2026-10-29,See You In My Nightmares,Kanye West feat. Lil Wayne,808s & Heartbreak (2008),https://www.instagram.com/reel/DfFHdG4x-lO/,https://music.apple.com/us/album/see-you-in-my-nightmares-feat-lil-wayne/1441410287?i=1441410417&uo=4,https://www.youtube.com/watch?v=T5e-nhk4HTQ
-87,2026-10-29,The Heat,Lil Wayne,Tha Carter (2004),https://www.instagram.com/reel/DfGX8I8xlUD/,https://music.apple.com/us/album/the-heat/1440745644?i=1440745827&uo=4,https://www.youtube.com/watch?v=uFNPSiPC0NI
-88,2026-10-30,Light Up,Drake & Jay-Z feat. Lil Wayne,Thank Me Later (2010),https://www.instagram.com/reel/DfIEzK9xARd/,https://music.apple.com/us/album/light-up-feat-ja%C3%BF-z/1440788780?i=1440789215&uo=4,https://www.youtube.com/watch?v=mU-vqUdQ6bc
-89,2026-10-31,Fix My Hat,Lil Wayne,,https://www.instagram.com/reel/DfKN5ktxYKR/,,https://www.youtube.com/watch?v=iuBM0kd6Yb8
-90,2026-10-31,Upgrade You Freestyle,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/DfK_4AyPtiq/,,https://www.youtube.com/watch?v=QmZV662IMSo
-91,2026-10-31,I'm A Monster (Eat You Alive),Lil Wayne,,https://www.instagram.com/reel/DfLqYKWxhmd/,,https://www.youtube.com/watch?v=U2ri8du3gV4
-92,2026-11-02,Do My Thang,Lil Wayne,,https://www.instagram.com/reel/DfPdGwnxedI/,,https://www.youtube.com/watch?v=EkqBV4bp1Sw
-93,2026-11-04,Big Dog,Benny The Butcher feat. Lil Wayne,Everybody Can't Go (2024),https://www.instagram.com/reel/DfVy2yfR_aZ/,https://music.apple.com/us/album/big-dog/1713971366?i=1713971369&uo=4,https://www.youtube.com/watch?v=-nZAav393Jg
-94,2026-11-09,Whip It Like A Slave,Lil Wayne,,https://www.instagram.com/reel/DfiukkMRTtq/,,https://www.youtube.com/watch?v=IuKZkskSm44
-95,2026-11-10,I'm Me,Lil Wayne,The Leak (2007),https://www.instagram.com/reel/DflYP5zxN77/,https://music.apple.com/us/album/im-me/1440743370?i=1440743373&uo=4,https://www.youtube.com/watch?v=O8A0uzl6EFM
-96,2026-11-11,Veterans Day,Rick Ross feat. Lil Wayne,,https://www.instagram.com/reel/DfmueitR5ez/,,https://www.youtube.com/watch?v=gGGhikcijvM
-97,2026-11-13,Time For Us To Fuck,Lil Wayne,,https://www.instagram.com/reel/Dfr2LoERh2k/,,https://www.youtube.com/watch?v=1cm3oAVhTsc
-98,2026-11-13,Ransom,Drake feat. Lil Wayne,,https://www.instagram.com/reel/DfsviEjx_Uh/,,https://www.youtube.com/watch?app=desktop&v=IilsFYPpI3k
-99,2026-11-14,I Get It In,Omarion feat. Lil Wayne,,https://www.instagram.com/reel/DfunTFFxsUz/,,https://www.youtube.com/watch?v=-wr69WVtgAs
-100,2026-11-15,Megaman,Lil Wayne,Tha Carter IV (2011),https://www.instagram.com/reel/Dfx6NZERWS1/,https://music.apple.com/us/album/megaman/1443260996?i=1443261008&uo=4,https://www.youtube.com/watch?v=FI7EtZPWxZU
-101,2026-11-17,Fly In,Lil Wayne,Tha Carter II (2005),https://www.instagram.com/reel/Df3RS-Yql1o/,https://music.apple.com/us/album/fly-in/1443918957?i=1443919426&uo=4,https://www.youtube.com/watch?v=NAf8_DMxgtE
-102,2026-11-17,Breaktime,Lil Wayne feat. Tyga,Outraged & Underage (2009),https://www.instagram.com/reel/Df3i5kStM1R/,,https://www.youtube.com/watch?v=kJbFsVLA2hI
-103,2026-11-18,6 Minutes Of Death,"Cassidy, Fabolous & Lil Wayne",I'm a Hustla (2005),https://www.instagram.com/reel/Df450dkRk8V/,https://music.apple.com/us/album/6-minutes-of-death/1744644940?i=1744645711&uo=4,https://www.youtube.com/watch?v=mO6pEj5UdpQ
-104,2026-11-20,This What I Call Her,Lil Wayne,Dedication 2 (2006),https://www.instagram.com/reel/Df99L2SxEW9/,,https://www.youtube.com/watch?app=desktop&v=OM5gJ1zEwlE
-105,2026-11-21,She Feelin Me,Nivea & Lil Wayne,The Carter Files (2006),https://www.instagram.com/reel/DgBnVoCRLyN/,,https://www.youtube.com/watch?v=mXB4WF09RE8
-106,2026-11-22,Studiolove,T-Pain & Lil Wayne,The Lost Remixes (2020),https://www.instagram.com/reel/DgDa94zxJqS/,,https://www.youtube.com/watch?v=XCUCgYMVFJY
-107,2026-11-23,You Nasty,Lil Wayne,We Are Young Money (2009),https://www.instagram.com/reel/DgF1w8cR53B/,,https://www.youtube.com/watch?v=j3MVMTSJIRQ
-108,2026-11-24,Single,Lil Wayne,No Ceilings (2009),https://www.instagram.com/reel/DgITBbRRfy7/,https://music.apple.com/us/album/im-single-feat-drake/1528649764?i=1528650400,https://www.youtube.com/watch?v=GQxWtv_UnU4
-109,2026-11-24,Sky Is The Limit,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/DgJg-cBReJH/,https://music.apple.com/gb/album/da-drought-3/1829406765,https://www.youtube.com/watch?v=-jjinYRsY4I
-110,2026-11-29,3 Peat,Lil Wayne,Tha Carter III (2008),https://www.instagram.com/reel/DgVXVARx1-T/,https://music.apple.com/us/album/3-peat/1440738372?i=1440738389&uo=4,https://www.youtube.com/watch?v=sINGvrL61VY
-111,2026-11-30,Neck Of The Woods,Birdman feat. Lil Wayne,Fast Money (2005),https://www.instagram.com/reel/DgXgrs9RlCl/,https://music.apple.com/us/album/neck-of-the-woods/1443506965?i=1443506974&uo=4,https://www.youtube.com/watch?v=hclkl6SrdVE
-112,2026-12-01,Leanin Low,Lil Wayne,Superstar Status (2008),https://www.instagram.com/reel/DgaK-C1xppb/,https://music.apple.com/us/album/leanin-low-feat-juelz-santana-lil-wayne/390915519?i=390915810&at=11l4DB&uo=4,https://www.youtube.com/watch?v=bPGcly3uc0I
-113,2026-12-01,Last Of A Dying Breed,Ludacris feat. Lil Wayne,Theater of the Mind (2008),https://www.instagram.com/reel/DgbCgi8RkTl/,https://music.apple.com/us/album/last-of-a-dying-breed-feat-lil-wayne/1486421831?i=1486421848&uo=4,https://www.youtube.com/watch?v=z6G6n80TKmg
-114,2026-12-02,Shootout,Lil Wayne,,https://www.instagram.com/reel/DgdSPgOC__a/,,
-115,2026-12-03,Millionaire Dream,Big Tymers feat. Lil Wayne & Cadillac,How You Luv That? (1998),https://www.instagram.com/reel/DgfbYGQxEYC/,https://music.apple.com/cv/album/how-you-luv-that/1476595662,https://www.youtube.com/watch?v=P4LTpCgPwvQ
-116,2026-12-04,Dough Is What I Got,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/DgiCv-bxUke/,https://music.apple.com/ca/song/dough-is-what-i-got/1829407164,https://www.youtube.com/watch?v=8LIVuuNo1Dc
-117,2026-12-04,Nike Boots,Lil Wayne,,https://www.instagram.com/reel/DgiRc8uRnJc/,,https://www.youtube.com/watch?v=zVbSTCL4Mkw
-118,2026-12-04,Party Like A Rockstar Remix,Shop Boyz feat. Lil Wayne,,https://www.instagram.com/reel/Dgi0695xYHC/,https://music.apple.com/us/album/party-like-a-rockstar-remix-feat-lil-wayne-chamillionaire/1445279580?i=1445279583&at=11l4DB&uo=4,https://www.youtube.com/watch?v=-2TOgCz75XM
-119,2026-12-05,Knuck If You Buck Freestyle,Lil Wayne,Young Money The Mixtape Volume 1 (2005),https://www.instagram.com/reel/Dgk3XROxxCS/,,https://www.youtube.com/watch?v=wgrwtb8Oh3A
-120,2026-12-06,I Like The View,Lil Wayne,Tha Carter IV (2011),https://www.instagram.com/reel/DgnNkDFxvfn/,https://music.apple.com/cv/song/i-like-the-view/1580652582,https://www.youtube.com/watch?v=FlUnM4EiC0M
-121,2026-12-06,We Gon Get Paid,Lil Wayne,,https://www.instagram.com/reel/Dgncfy7gQM2/,,https://www.youtube.com/watch?v=ZH7ztLbMu5Y
-122,2026-12-06,You,Lloyd feat. Lil Wayne,Street Love (2007),https://www.instagram.com/reel/DgocZ9dgUXR/,https://music.apple.com/us/album/you-feat-lil-wayne/1440761305?i=1440761318&uo=4,https://www.youtube.com/watch?v=YVLHaqeJzEk
-123,2026-12-08,Brown Paper Bag,DJ Khaled feat. Lil Wayne,We the Best (2007),https://www.instagram.com/reel/DgsQtOTxnAv/,https://music.apple.com/us/album/brown-paper-bag-feat-young-jeezy-juelz-santana-rick/1347166322?i=1347166330&uo=4,https://www.youtube.com/watch?v=fmNYaqvlBVI
-124,2026-12-08,Thank You,Mack Maine & Lil Wayne,Zone Out Season 2 (2009),https://www.instagram.com/reel/DgtYaHWRGgW/,,
-125,2026-12-09,Prom Queen,Lil Wayne,Rebirth (2010),https://www.instagram.com/reel/Dgv32UrRyIq/,https://music.apple.com/us/album/prom-queen/1445278889?i=1445278891&uo=4,https://www.youtube.com/watch?v=lTurfn7vvCk
-126,2026-12-10,My Birthday,Lil Wayne,Don't Let It Go To Waste (2012),https://www.instagram.com/reel/DgxVHavRdJ6/,,https://www.youtube.com/watch?v=AN_0nSoDjXs
-127,2026-12-11,You,Lil Wayne,,https://www.instagram.com/reel/Dg0wYV8xzDk/,,
-128,2026-12-12,Uh Ohhh,Ja Rule feat. Lil Wayne,The Mirror (2009),https://www.instagram.com/reel/Dg2hha3xbxF/,,https://www.youtube.com/watch?v=AzdTIGqBRHo
-129,2026-12-16,Grew Up A Screw Up,Lil Wayne,Lil Weezy Ana Vol. 1 (2006),https://www.instagram.com/reel/DhAy5x3RVdz/,,https://www.youtube.com/watch?v=NrOH0k4XR8o
-130,2026-12-17,Broke Up,Lil Wayne feat. Fre$H & Gudda Gudda,No Ceilings (2009),https://www.instagram.com/reel/DhEPxqYgCOq/,https://music.apple.com/ca/song/broke-up-feat-fre%24h-gudda-gudda/1528650158,https://www.youtube.com/watch?v=yZ4vrRnkboE
-131,2026-12-21,Losing My Mind,Gorilla Zoe feat. Lil Wayne,I Am Atlanta (2008),https://www.instagram.com/reel/DhOV0SDxZik/,,https://www.youtube.com/watch?v=upvSI8fxK1s
-132,2026-12-21,9mm,David Banner & Akon feat. Lil Wayne,The Greatest Story Ever Told (2008),https://www.instagram.com/reel/DhO4JyDRfHU/,https://music.apple.com/cv/album/the-greatest-story-ever-told/1443641006,https://www.youtube.com/watch?v=Yh0pPUiIoRY
-133,2026-12-22,Salute Me,Fabolous feat. Lil Wayne,Loso's Way (2009),https://www.instagram.com/reel/DhQHHX_NOQ9/,https://music.apple.com/us/song/salute-feat-lil-wayne/1472510411,https://www.youtube.com/watch?v=ZwSGa_j9JQk
-134,2026-12-22,Turn My Swag On Remix,Soulja Boy feat. Lil Wayne,,https://www.instagram.com/reel/DhQskSGxFeg/,,https://www.youtube.com/watch?v=iaFa0sYjId8
-135,2026-12-22,Banned From TV,Lil Wayne,No Ceilings (2009),https://www.instagram.com/reel/DhRdYkbq9G_/,https://music.apple.com/us/album/no-ceilings/1528649764,https://www.youtube.com/watch?v=9Qx6Wjn55Mk
-136,2026-12-23,Birds Flying High,Lil Wayne feat. Juelz Santana,Blow (2006),https://www.instagram.com/reel/DhSr2Vkt0wF/,,https://www.youtube.com/watch?v=qzImfFE5L9U
-137,2026-12-23,I Got Some Money On Me,Lil Wayne feat. Birdman,Tha Carter IV (2011),https://www.instagram.com/reel/DhT3xC-Rke1/,https://music.apple.com/cv/song/i-got-some-money-on-me-feat-birdman/1580652589,https://www.youtube.com/watch?v=6F0X1PtvNUQ
-138,2026-12-26,I'm The Truth,Lil Wayne,,https://www.instagram.com/reel/DhbQoZuRPvi/,,https://www.youtube.com/watch?v=diT3cIJBfIQ
-139,2026-12-26,Color Me Bad,Lil Wayne,The Incredible Truth (2009),https://www.instagram.com/reel/DhbfsOcR3iG/,,https://www.youtube.com/watch?v=Y1aeXgZNChQ
-140,2026-12-27,Rude Boy,Lil Wayne,,https://www.instagram.com/reel/DhdUcTXCR30/,,
-141,2026-12-27,Money In My Pocket,Short Dawg feat. Lil Wayne,,https://www.instagram.com/reel/DhdmX-RxobI/,,https://www.youtube.com/watch?v=jIAYZr1ehdw
-142,2026-12-28,Dipset,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/Dhgj875q-Ou/,https://music.apple.com/gb/album/da-drought-3/1829406765,https://www.youtube.com/watch?v=JHHOpICSFf0
-143,2026-12-29,Back On My Grizzy,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/DhiZ_4OiPeI/,https://music.apple.com/us/album/back-on-my-grizzy/1829406765?i=1829407179&uo=4,https://www.youtube.com/watch?v=zKzoMAMgNLw
-144,2026-12-29,They Still Like Me,Lil Wayne,Dedication 2 (2006),https://www.instagram.com/reel/DhjW9-5KoaV/,,https://www.youtube.com/watch?v=oixSVDngp7k
-145,2026-12-30,Shine,"Lil Wayne feat. Baby, Mack 10 & Mikkey",Lights Out (2000),https://www.instagram.com/reel/Dhk0YFhipXT/,https://music.apple.com/us/album/shine-feat-baby-mack-10-mikkey/1444139018?i=1444139251&uo=4,https://www.youtube.com/watch?v=vyaTAr8W0U0
-146,2026-12-30,Blucka Blucka Freestyle,Lil Wayne,,https://www.instagram.com/reel/DhlTFQtRYyW/,,
-147,2026-12-30,Big Bad Wolf,Lil Wayne,Dedication 6: Reloaded (2018),https://www.instagram.com/reel/Dhly8UixSoM/,,https://www.youtube.com/watch?v=lYATz3STgew
+position,series_number,date,title,artist,album,instagram_url,apple_music_url,youtube_url
+1,1,2026-08-28,Zoo,Lil Wayne feat. Mack Maine,,https://www.instagram.com/reel/DcmOtJNPFgY/,,https://www.youtube.com/watch?v=VKm_CVpIh38
+2,2,2026-08-28,SportsCenter,Lil Wayne,Dedication 2 (2006),https://www.instagram.com/reel/DcmW-e0Bre9/,,https://www.youtube.com/watch?v=PiOfOnTFA_M
+3,3,2026-08-28,Rap Cemetery,Lil Wayne feat. Juelz Santana,,https://www.instagram.com/reel/DcmtshVx5Sw/,,
+4,4,2026-08-28,Inkredible,Trae Tha Truth feat. Lil Wayne & Rick Ross,,https://www.instagram.com/reel/Dcm_x8YRqWw/,https://music.apple.com/us/album/inkredible-feat-lil-wayne-rick-ross/898604612?i=898604616&uo=4,https://www.youtube.com/watch?v=lSNltEIqOpg
+5,5,2026-08-29,I Told Y'all,Lil Wayne,,https://www.instagram.com/reel/DcoHSdxRGvl/,,https://www.youtube.com/watch?v=BQTMlSkX1RQ
+6,6,2026-08-29,Ask Them Hoes,Lil Wayne,,https://www.instagram.com/reel/DcoSgtRBM7S/,,https://www.youtube.com/watch?v=07_25S94FJg
+7,7,2026-08-29,Donks,Lil Wayne,Lil Weezy Ana Vol. 1 (2006),https://www.instagram.com/reel/Dcoqaigx5aV/,,https://www.youtube.com/watch?v=V73Kldw6DoY
+8,8,2026-08-29,Hot Shit,Juelz Santana & Lil Wayne,Blow (2006),https://www.instagram.com/reel/DcpYRMNgQjs/,,https://www.youtube.com/watch?v=Cz6V3_jVy1Q
+9,9,2026-08-29,30 Minutes From New Orleans,Lil Wayne,,https://www.instagram.com/reel/DcppPfqgfrw/,https://music.apple.com/us/song/30-minutes-to-orleans/447831269,https://www.youtube.com/watch?v=VbDJGnOknsQ
+10,10,2026-08-30,Crying Out For Me,Lil Wayne,,https://www.instagram.com/reel/DcrHiVexm44/,,https://www.youtube.com/watch?v=3W-1Z3nwETU
+11,11,2026-08-30,Smoke Sum,Curren$y feat. Lil Wayne,Verde Terrace (2011),https://www.instagram.com/reel/DcrWXmPvsuT/,,https://www.youtube.com/watch?v=DWUq37z2DoM
+12,12,2026-08-30,New Slaves,Lil Wayne,Dedication 5 (2013),https://www.instagram.com/reel/DcrmAfcxDRf/,,https://www.youtube.com/watch?v=soLKQBy-KpA
+13,13,2026-08-31,Yes,Lil Wayne feat. Pharrell,,https://www.instagram.com/reel/DctZb9YxqJh/,,https://www.youtube.com/watch?v=LPMPfQVY8gY
+14,14,2026-08-31,Look At Me Now,Chris Brown feat. Lil Wayne & Busta Rhymes,F.A.M.E. (2011),https://www.instagram.com/reel/DcttlK6RwNH/,https://music.apple.com/us/song/look-at-me-now-feat-lil-wayne-busta-rhymes/422045110,https://www.youtube.com/watch?v=8gyLR4NfMiI
+15,15,2026-08-31,Swagger,Lil Wayne,,https://www.instagram.com/reel/DcuGzZHR9_h/,,https://www.youtube.com/watch?v=TN4rnM0gu2A
+16,16,2026-08-31,Alphabet Bitches,Lil Wayne,,https://www.instagram.com/reel/DculvTqRHns/,,https://www.youtube.com/watch?v=qAnnfXgxXVo
+17,17,2026-09-01,Moment Of Clarity,Lil Wayne,The Prefix (2004),https://www.instagram.com/reel/Dcwf7H7vNLK/,,https://www.youtube.com/watch?v=neLy9bDNJ1I
+18,18,2026-09-01,David Banner,Lil Wayne,Lil Weezy Ana Vol. 1 (2006),https://www.instagram.com/reel/Dcwq7OVxn1w/,,https://www.youtube.com/watch?v=xa2ujJYnoFU
+19,19,2026-09-01,Demolition Freestyle P. 2,Lil Wayne & Gudda Gudda,Guddaville (2009),https://www.instagram.com/reel/DcxAE5wx169/,,https://www.youtube.com/watch?v=giqsfc_LnDs
+20,20,2026-09-02,Boom,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/Dcy3aOgxSYy/,https://music.apple.com/gb/album/da-drought-3/1829406765,https://www.youtube.com/watch?v=QXS_HOUQR-o
+21,21,2026-09-02,Famous,Lil Wayne,Tha Carter V (2018),https://www.instagram.com/reel/DczM-N9R7Rk/,https://music.apple.com/us/album/famous-feat-reginae-carter/1532439763?i=1532441649&uo=4,https://www.youtube.com/watch?v=_JXaLH82CH4
+22,22,2026-09-02,Million Dollar Baby,Lil Wayne,,https://www.instagram.com/reel/DczuNoxRKD6/,,https://www.youtube.com/watch?v=pMJKVD4Vdug
+23,23,2026-09-03,Cannon,Lil Wayne,Dedication 2 (2006),https://www.instagram.com/reel/Dc1r6kPTI6w/,https://music.apple.com/nz/song/cannon-feat-freeway/906216593,https://www.youtube.com/watch?v=M4Lt-jkXHvs
+24,24,2026-09-03,Ain't That A Bitch,Lil Wayne,Tha Carter (2004),https://www.instagram.com/reel/Dc15Q7YRnNA/,https://music.apple.com/us/album/aint-that-a-bitch/1440745644?i=1440745915&uo=4,https://www.youtube.com/watch?v=NqreZS0k3dk
+25,25,2026-09-04,Hawaii 5.0,Lil Wayne,,https://www.instagram.com/reel/Dc3_LyrRSxn/,,https://www.youtube.com/watch?app=desktop&v=YY2OkACOhRI
+26,26,2026-09-04,Run This Town,Lil Wayne,No Ceilings (2009),https://www.instagram.com/reel/Dc43KjlxyoJ/,,https://www.youtube.com/watch?v=istS-xTtcoY
+27,27,2026-09-05,Where You At,Lil Wayne,500 Degreez (2002),https://www.instagram.com/reel/Dc6MOFBRpoQ/,https://music.apple.com/us/album/where-you-at/1443531908?i=1443532141,https://www.youtube.com/watch?v=YaUlRexKdVc
+28,28,2026-09-05,Unstoppable,Drake feat. Lil Wayne,So Far Gone (2009),https://www.instagram.com/reel/Dc7TxqMRdWh/,https://music.apple.com/us/album/unstoppable-feat-santigold-lil-wayne/1453336206?i=1453336217&uo=4,https://www.youtube.com/watch?v=SLHKNgttzj8
+29,29,2026-09-06,Fuck A Nigga Thank,Kid Kid feat. Lil Wayne,Where Is Kidd Kidd? (2009),https://www.instagram.com/reel/Dc9Q0zqTmjQ/,,https://www.youtube.com/watch?v=8QfPFY6n6mA
+30,30,2026-09-06,Renegade,Kid Kid & Lil Wayne,SQ4 (2002),https://www.instagram.com/reel/Dc9-4kqRWG6/,,https://www.youtube.com/watch?v=IXBaqtJJT2k
+31,31,2026-09-07,Drip,Young Joc feat. Lil Wayne,,https://www.instagram.com/reel/DdAbnq6Ra0E/,,https://www.youtube.com/watch?v=5AVrfp4aR30
+32,32,2026-09-07,Oops,Lil Wayne,,https://www.instagram.com/reel/DdAlXb3Rzkw/,https://music.apple.com/us/album/oops/1556126581?i=1556126838&uo=4,https://www.youtube.com/watch?v=hKpsAtr0Zm4
+33,33,2026-09-08,Yeahhh,Lil Wayne,,https://www.instagram.com/reel/DdDJZtzRlRp/,,https://www.youtube.com/watch?v=7aaB1cR97-4
+34,34,2026-09-08,In The Morning,Lil Wayne,,https://www.instagram.com/reel/DdDQsr6RD67/,,https://www.youtube.com/watch?v=xmZneSj5Rhc
+35,35,2026-09-09,The Other Side,Lil Wayne,Dedication 3 (2008),https://www.instagram.com/reel/DdFkKhUxuT3/,,https://www.youtube.com/watch?v=gyg5caYzYSI
+36,36,2026-09-09,I Feel Like Dying,Lil Wayne,,https://www.instagram.com/reel/DdFtrU-xbiN/,,https://www.youtube.com/watch?v=Uu9Uywc7Kr8
+37,37,2026-09-10,Pussy Money Weed,Lil Wayne,,https://www.instagram.com/reel/DdIRnHZglZM/,,https://www.youtube.com/watch?v=aUkh_aOIL2Y
+38,38,2026-09-12,Believer,Imagine Dragons feat. Lil Wayne,,https://www.instagram.com/reel/DdMcnqqR-j_/,https://music.apple.com/us/album/believer/1411625594?i=1411628233&uo=4,https://www.youtube.com/watch?v=BKVIyxQfrJc
+39,39,2026-09-12,Sorry 4 The Wait,Lil Wayne,Sorry 4 the Wait (2011),https://www.instagram.com/reel/DdMpdjyRET3/,https://music.apple.com/us/album/sorry-4-the-wait/1605046476,https://www.youtube.com/watch?v=e_fZbUpGplA
+40,40,2026-09-14,Thinking To Myself,Lil Wayne feat. Gudda Gudda,Where Is Kidd Kidd? (2009),https://www.instagram.com/reel/DdR7ybrvXV_/,,https://www.youtube.com/watch?v=TZbEg0UdBTo
+41,41,2026-09-15,Georgia Bush,Lil Wayne feat. Gudda Gudda,Dedication 2 (2006),https://www.instagram.com/reel/DdVJGhGxTAM/,,https://www.youtube.com/watch?v=wkA3p3YqH9U
+42,42,2026-09-16,Ether,Lil Wayne,SQ1 (2002),https://www.instagram.com/reel/DdW33gSxeTj/,,https://www.youtube.com/watch?v=65lZinMopME
+43,43,2026-09-17,Watch My Shoes,Lil Wayne,No Ceilings (2009),https://www.instagram.com/reel/DdY7jbwRn3G/,https://music.apple.com/us/album/shoes/1528649764?i=1528650157&at=11l4DB&uo=4,https://www.youtube.com/watch?v=2JqHU-NXNuY
+44,44,2026-09-18,Motivation,Kelly Rowland feat. Lil Wayne,Here I Am (2011),https://www.instagram.com/reel/DdcvjCbR5v3/,https://music.apple.com/us/album/motivation-feat-lil-wayne/1443125118?i=1443125346&uo=4,https://www.youtube.com/watch?v=s1XozsBN5Z4
+45,45,2026-09-19,Put The Light On Me,Lil Wayne,,https://www.instagram.com/reel/DdfGEOvxFAt/,https://music.apple.com/us/album/put-the-light-on-me/462936168?i=462936170&uo=4,
+46,46,2026-09-20,Brand New,Lil Wayne,Hit Me When U Leave the Klub: The Playlist (2023),https://www.instagram.com/reel/Ddhy6X4RP5l/,https://music.apple.com/us/album/brand-new/1709610929?i=1709610931&uo=4,https://www.youtube.com/watch?v=tnrAmSV9Ulw
+47,46.5,2026-09-20,Damn I'm Cold,Bun B feat. Lil Wayne,II Trill (2008),https://www.instagram.com/reel/Ddh8ERVxpuF/,https://music.apple.com/za/song/damn-im-cold/1813079430,https://www.youtube.com/watch?v=YyR1eWHC7Mc
+48,47,2026-09-21,Showtime,Lil Wayne,,https://www.instagram.com/reel/DdjfYKHRrIY/,,https://www.youtube.com/watch?v=BwN2YaxnLlE
+49,48,2026-09-21,C.O.L.O.U.R.S,Lil Wayne,Can't Tell Me Nothing: The Official Mixtape (2007),https://www.instagram.com/reel/Ddj5Y__vsPp/,,https://www.youtube.com/watch?v=bUfBGXXJvds
+50,49,2026-09-21,Demolition Pt. 1,Gudda Gudda & Lil Wayne,Guddaville (2009),https://www.instagram.com/reel/DdkoTTpxl3p/,,https://www.youtube.com/watch?v=RMR7_E2VWIA
+51,50,2026-09-22,Hit'em Up,Lil Wayne,Tha Carter II (2005),https://www.instagram.com/reel/DdmBE9ux4qb/,https://music.apple.com/us/album/hit-em-up/1443918957?i=1443919968&uo=4,https://www.youtube.com/watch?v=xr3HQJrlVOM
+52,51,2026-09-22,Fuck Tha World,Lil Wayne,Tha Block Is Hot (1999),https://www.instagram.com/reel/Ddm0dHeRcdD/,https://music.apple.com/us/album/f-tha-world/1440757472?i=1440758029,https://www.youtube.com/watch?v=XwUNmxlN_m0
+53,52,2026-09-23,Something You Forgot,Lil Wayne,,https://www.instagram.com/reel/Ddo59Q1xQ7c/,,https://www.youtube.com/watch?v=P1LeXLsvoHI
+54,53,2026-09-24,La La La,Lil Wayne,Tha Carter III (2008),https://www.instagram.com/reel/Ddq52WQRS9F/,https://music.apple.com/ph/song/la-la-feat-brisco-busta-rhymes/1440737350,https://www.youtube.com/watch?v=LTqidwHIzDw
+55,54,2026-09-24,Stand Up,T.I. feat. Lil Wayne,Urban Legend (2004),https://www.instagram.com/reel/DdsUm3aRD8Z/,https://music.apple.com/us/album/stand-up-feat-trick-daddy-lil-jon-lil-wayne/1258952771?i=1258952995&uo=4,https://www.youtube.com/watch?v=rIsG7ZvakD4
+56,55,2026-09-25,Prostitute Flange,Lil Wayne,,https://www.instagram.com/reel/DduzJLtRlVa/,,https://www.youtube.com/watch?v=i6tI6G32xEU
+57,56,2026-09-26,Me And My Drank,Lil Wayne,6 O'Clock Worldwide (2009),https://www.instagram.com/reel/DdwsAytIdC6/,https://music.apple.com/us/album/me-and-my-drink-feat-lil-wayne-short-dawg/343924786?i=343925102,https://www.youtube.com/watch?v=x0ZNo8jEzeM
+58,57,2026-09-27,With You,Lil Wayne feat. Drake,I Am Not a Human Being (2010),https://www.instagram.com/reel/DdzXLEIT-ed/,https://music.apple.com/us/album/with-you-feat-drake/1443110837?i=1443110845&uo=4,https://www.youtube.com/watch?v=c4Y5KE5DFDM
+59,58,2026-09-28,I Know The Future,Lil Wayne,,https://www.instagram.com/reel/Dd1VPHSxZh_/,,https://www.youtube.com/watch?v=fFhhiWJcGHc
+60,59,2026-09-28,Bad Side,Juelz Santana & Lil Wayne,,https://www.instagram.com/reel/Dd1qYWDRPHp/,,https://www.youtube.com/watch?v=0TVcxjF9xec
+61,60,2026-09-29,With One Arm,Juelz Santana & Lil Wayne,,https://www.instagram.com/reel/Dd3w6rRtiEd/,,https://www.youtube.com/watch?v=GtIGd8oWvyM
+62,61,2026-09-30,I'm A Beast,Lil Wayne,,https://www.instagram.com/reel/Dd6414PRuYc/,,https://www.youtube.com/watch?v=oarR_cXsRSo
+63,62,2026-10-01,Mike Tyson Flow,Lil Wayne,Louisianimal (2008),https://www.instagram.com/reel/Dd86MmFxhaT/,,https://www.youtube.com/watch?v=0ZHU4IMh888
+64,63,2026-10-02,Live From The 504,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/Dd_4TqGRYGE/,,https://www.youtube.com/watch?v=2ovA7ZkB0j4
+65,64,2026-10-03,Beat Without Bass,Lil Wayne,Blame It on the Henny (2008),https://www.instagram.com/reel/DeDqGRJxiTS/,,https://www.youtube.com/watch?v=me6WdfMY4Wk
+66,65,2026-10-04,Soo Woo,The Game feat. Lil Wayne,Purp & Patron (2011),https://www.instagram.com/reel/DeF7YUNRXYA/,,https://www.youtube.com/watch?v=xpJGOuyc3vk
+67,66,2026-10-05,Red Rum,Lil Wayne,,https://www.instagram.com/reel/DeHXY3GRRs7/,,https://www.youtube.com/watch?v=l-4H7z9LIdM
+68,67,2026-10-06,Playing With Fire,Lil Wayne,Tha Carter III (2008),https://www.instagram.com/reel/DeJ6nUqxCpz/,,https://www.youtube.com/watch?v=ssdfdpjZ4I8
+69,68,2026-10-07,Gossip,Lil Wayne,The Leak (2007),https://www.instagram.com/reel/DeM5DdCRFRc/,https://music.apple.com/us/album/gossip/1440743370?i=1440743375&uo=4,https://www.youtube.com/watch?v=0sNTQo_uAOs
+70,69,2026-10-08,Rewind,Juelz Santana & Lil Wayne,Blow (2006),https://www.instagram.com/reel/DePRpFhRwyI/,,https://www.youtube.com/watch?v=_qRs_RhJfn0
+71,70,2026-10-08,BM JR,Lil Wayne,Tha Carter (2004),https://www.instagram.com/reel/DeQNtUaRmgZ/,https://music.apple.com/us/album/bm-j-r/1440745644?i=1440745813&uo=4,https://www.youtube.com/watch?v=q9W0lhsdyp4
+72,71,2026-10-10,Marvin's Room,Lil Wayne,Sorry 4 the Wait (2011),https://www.instagram.com/reel/DeUqbZKR7YQ/,,https://www.youtube.com/watch?v=PB25sxSM5IM
+73,72,2026-10-11,Suck It Or Not,Cam'ron feat. Lil Wayne,Killa Season (2006),https://www.instagram.com/reel/DeXWze_CL6T/,https://music.apple.com/us/album/touch-it-or-not-feat-lil-wayne/1406845309?i=1406846816,https://www.youtube.com/watch?v=jMtoNW434yQ
+74,73,2026-10-12,Ignorant Shit,Drake feat. Lil Wayne,So Far Gone (2009),https://www.instagram.com/reel/DeZpT_ExStT/,https://music.apple.com/cv/song/ignant-shit-feat-lil-wayne/1452017949,https://www.youtube.com/watch?v=r3fLQjpM7vg
+75,74,2026-10-14,Gettin' Some Head,Lil Wayne,Dedication 2 (2006),https://www.instagram.com/reel/DeekgluRsnT/,,https://www.youtube.com/watch?v=RYiweS-PB3E
+76,75,2026-10-15,I'm On It,Tyga feat. Lil Wayne,Fan of a Fan (2010),https://www.instagram.com/reel/DeiMTX9xqJD/,https://music.apple.com/us/album/im-on-it-feat-lil-wayne/1445139822?i=1445139825&uo=4,https://www.youtube.com/watch?v=bBKMsSAFOqM
+77,76,2026-10-15,New Orleans Maniac,Gudda Gudda & Lil Wayne,,https://www.instagram.com/reel/DeiUZvyRO4O/,,https://www.youtube.com/watch?v=WW4csthfuEw
+78,77,2026-10-16,Type Of Way,T.I. & Lil Wayne,Dedication 5 (2013),https://www.instagram.com/reel/Dek5cp7R0yp/,,https://www.youtube.com/watch?v=WdZpaJmWUEU
+79,78,2026-10-17,Miss Me,Drake feat. Lil Wayne,Thank Me Later (2010),https://www.instagram.com/reel/DenrkzxRY96/,https://music.apple.com/us/album/miss-me-feat-lil-wayne/1440788780?i=1440789219&uo=4,https://www.youtube.com/watch?v=QP5LacYtljM
+80,79,2026-10-18,Whip It,Lil Wayne,Tha Carter III (2008),https://www.instagram.com/reel/Deo3un0xusD/,https://music.apple.com/gb/song/whip-it/1445140562,https://www.youtube.com/watch?v=j3Sy47RG5-U
+81,80,2026-10-19,Army Gunz,Birdman & Lil Wayne,"Like Father, Like Son (2006)",https://www.instagram.com/reel/Desg0HjxVmi/,https://music.apple.com/us/album/army-gunz/1452863859?i=1452864467&uo=4,https://www.youtube.com/watch?v=d6Yyehm24Mo
+82,81,2026-10-20,I'm Way More Fly Than You,Lil Wayne feat. Jazze Pha,Tha Carter (2004),https://www.instagram.com/reel/DeuvA6ux5an/,https://music.apple.com/bz/album/tha-carter/1807815955,https://www.youtube.com/watch?v=V1I0X4jn5JM
+83,82,2026-10-21,Best Of Me Free,Lil Wayne,SQ4 (2002),https://www.instagram.com/reel/Dexnxj0RGe-/,,https://www.youtube.com/watch?v=2oK-OqFK6sk
+84,83,2026-10-27,Fuckin' Problems,Lil Wayne,Dedication 5 (2013),https://www.instagram.com/reel/DfAgh9VCNuy/,,https://www.youtube.com/watch?v=jvEKA93wDyQ
+85,84,2026-10-28,FuckWitMeYouKnowIGotIt,Lil Wayne,Dedication 5 (2013),https://www.instagram.com/reel/DfDvLMCx8W0/,,https://www.youtube.com/watch?v=U8mb1lrR5W4
+86,85,2026-10-29,See You In My Nightmares,Kanye West feat. Lil Wayne,808s & Heartbreak (2008),https://www.instagram.com/reel/DfFHdG4x-lO/,https://music.apple.com/us/album/see-you-in-my-nightmares-feat-lil-wayne/1441410287?i=1441410417&uo=4,https://www.youtube.com/watch?v=T5e-nhk4HTQ
+87,86,2026-10-29,The Heat,Lil Wayne,Tha Carter (2004),https://www.instagram.com/reel/DfGX8I8xlUD/,https://music.apple.com/us/album/the-heat/1440745644?i=1440745827&uo=4,https://www.youtube.com/watch?v=uFNPSiPC0NI
+88,87,2026-10-30,Light Up,Drake & Jay-Z feat. Lil Wayne,Thank Me Later (2010),https://www.instagram.com/reel/DfIEzK9xARd/,https://music.apple.com/us/album/light-up-feat-ja%C3%BF-z/1440788780?i=1440789215&uo=4,https://www.youtube.com/watch?v=mU-vqUdQ6bc
+89,88,2026-10-31,Fix My Hat,Lil Wayne,,https://www.instagram.com/reel/DfKN5ktxYKR/,,https://www.youtube.com/watch?v=iuBM0kd6Yb8
+90,89,2026-10-31,Upgrade You Freestyle,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/DfK_4AyPtiq/,,https://www.youtube.com/watch?v=QmZV662IMSo
+91,90,2026-10-31,I'm A Monster (Eat You Alive),Lil Wayne,,https://www.instagram.com/reel/DfLqYKWxhmd/,,https://www.youtube.com/watch?v=U2ri8du3gV4
+92,91,2026-11-02,Do My Thang,Lil Wayne,,https://www.instagram.com/reel/DfPdGwnxedI/,,https://www.youtube.com/watch?v=EkqBV4bp1Sw
+93,92,2026-11-04,Big Dog,Benny The Butcher feat. Lil Wayne,Everybody Can't Go (2024),https://www.instagram.com/reel/DfVy2yfR_aZ/,https://music.apple.com/us/album/big-dog/1713971366?i=1713971369&uo=4,https://www.youtube.com/watch?v=-nZAav393Jg
+94,93,2026-11-09,Whip It Like A Slave,Lil Wayne,,https://www.instagram.com/reel/DfiukkMRTtq/,,https://www.youtube.com/watch?v=IuKZkskSm44
+95,94,2026-11-10,I'm Me,Lil Wayne,The Leak (2007),https://www.instagram.com/reel/DflYP5zxN77/,https://music.apple.com/us/album/im-me/1440743370?i=1440743373&uo=4,https://www.youtube.com/watch?v=O8A0uzl6EFM
+96,95,2026-11-11,Veterans Day,Rick Ross feat. Lil Wayne,,https://www.instagram.com/reel/DfmueitR5ez/,,https://www.youtube.com/watch?v=gGGhikcijvM
+97,96,2026-11-13,Time For Us To Fuck,Lil Wayne,,https://www.instagram.com/reel/Dfr2LoERh2k/,,https://www.youtube.com/watch?v=1cm3oAVhTsc
+98,97,2026-11-13,Ransom,Drake feat. Lil Wayne,,https://www.instagram.com/reel/DfsviEjx_Uh/,,https://www.youtube.com/watch?app=desktop&v=IilsFYPpI3k
+99,98,2026-11-14,I Get It In,Omarion feat. Lil Wayne,,https://www.instagram.com/reel/DfunTFFxsUz/,,https://www.youtube.com/watch?v=-wr69WVtgAs
+100,99,2026-11-15,Megaman,Lil Wayne,Tha Carter IV (2011),https://www.instagram.com/reel/Dfx6NZERWS1/,https://music.apple.com/us/album/megaman/1443260996?i=1443261008&uo=4,https://www.youtube.com/watch?v=FI7EtZPWxZU
+101,100,2026-11-17,Fly In,Lil Wayne,Tha Carter II (2005),https://www.instagram.com/reel/Df3RS-Yql1o/,https://music.apple.com/us/album/fly-in/1443918957?i=1443919426&uo=4,https://www.youtube.com/watch?v=NAf8_DMxgtE
+102,101,2026-11-17,Breaktime,Lil Wayne feat. Tyga,Outraged & Underage (2009),https://www.instagram.com/reel/Df3i5kStM1R/,,https://www.youtube.com/watch?v=kJbFsVLA2hI
+103,102,2026-11-18,6 Minutes Of Death,"Cassidy, Fabolous & Lil Wayne",I'm a Hustla (2005),https://www.instagram.com/reel/Df450dkRk8V/,https://music.apple.com/us/album/6-minutes-of-death/1744644940?i=1744645711&uo=4,https://www.youtube.com/watch?v=mO6pEj5UdpQ
+104,103,2026-11-20,This What I Call Her,Lil Wayne,Dedication 2 (2006),https://www.instagram.com/reel/Df99L2SxEW9/,,https://www.youtube.com/watch?app=desktop&v=OM5gJ1zEwlE
+105,104,2026-11-21,She Feelin Me,Nivea & Lil Wayne,The Carter Files (2006),https://www.instagram.com/reel/DgBnVoCRLyN/,,https://www.youtube.com/watch?v=mXB4WF09RE8
+106,105,2026-11-22,Studiolove,T-Pain & Lil Wayne,The Lost Remixes (2020),https://www.instagram.com/reel/DgDa94zxJqS/,,https://www.youtube.com/watch?v=XCUCgYMVFJY
+107,106,2026-11-23,You Nasty,Lil Wayne,We Are Young Money (2009),https://www.instagram.com/reel/DgF1w8cR53B/,,https://www.youtube.com/watch?v=j3MVMTSJIRQ
+108,107,2026-11-24,Single,Lil Wayne,No Ceilings (2009),https://www.instagram.com/reel/DgITBbRRfy7/,https://music.apple.com/us/album/im-single-feat-drake/1528649764?i=1528650400,https://www.youtube.com/watch?v=GQxWtv_UnU4
+109,108,2026-11-24,Sky Is The Limit,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/DgJg-cBReJH/,https://music.apple.com/gb/album/da-drought-3/1829406765,https://www.youtube.com/watch?v=-jjinYRsY4I
+110,109,2026-11-29,3 Peat,Lil Wayne,Tha Carter III (2008),https://www.instagram.com/reel/DgVXVARx1-T/,https://music.apple.com/us/album/3-peat/1440738372?i=1440738389&uo=4,https://www.youtube.com/watch?v=sINGvrL61VY
+111,110,2026-11-30,Neck Of The Woods,Birdman feat. Lil Wayne,Fast Money (2005),https://www.instagram.com/reel/DgXgrs9RlCl/,https://music.apple.com/us/album/neck-of-the-woods/1443506965?i=1443506974&uo=4,https://www.youtube.com/watch?v=hclkl6SrdVE
+112,111,2026-12-01,Leanin Low,Lil Wayne,Superstar Status (2008),https://www.instagram.com/reel/DgaK-C1xppb/,https://music.apple.com/us/album/leanin-low-feat-juelz-santana-lil-wayne/390915519?i=390915810&at=11l4DB&uo=4,https://www.youtube.com/watch?v=bPGcly3uc0I
+113,112,2026-12-01,Last Of A Dying Breed,Ludacris feat. Lil Wayne,Theater of the Mind (2008),https://www.instagram.com/reel/DgbCgi8RkTl/,https://music.apple.com/us/album/last-of-a-dying-breed-feat-lil-wayne/1486421831?i=1486421848&uo=4,https://www.youtube.com/watch?v=z6G6n80TKmg
+114,113,2026-12-02,Shootout,Lil Wayne,,https://www.instagram.com/reel/DgdSPgOC__a/,,
+115,114,2026-12-03,Millionaire Dream,Big Tymers feat. Lil Wayne & Cadillac,How You Luv That? (1998),https://www.instagram.com/reel/DgfbYGQxEYC/,https://music.apple.com/cv/album/how-you-luv-that/1476595662,https://www.youtube.com/watch?v=P4LTpCgPwvQ
+116,115,2026-12-04,Dough Is What I Got,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/DgiCv-bxUke/,https://music.apple.com/ca/song/dough-is-what-i-got/1829407164,https://www.youtube.com/watch?v=8LIVuuNo1Dc
+117,116,2026-12-04,Nike Boots,Lil Wayne,,https://www.instagram.com/reel/DgiRc8uRnJc/,,https://www.youtube.com/watch?v=zVbSTCL4Mkw
+118,117,2026-12-04,Party Like A Rockstar Remix,Shop Boyz feat. Lil Wayne,,https://www.instagram.com/reel/Dgi0695xYHC/,https://music.apple.com/us/album/party-like-a-rockstar-remix-feat-lil-wayne-chamillionaire/1445279580?i=1445279583&at=11l4DB&uo=4,https://www.youtube.com/watch?v=-2TOgCz75XM
+119,118,2026-12-05,Knuck If You Buck Freestyle,Lil Wayne,Young Money The Mixtape Volume 1 (2005),https://www.instagram.com/reel/Dgk3XROxxCS/,,https://www.youtube.com/watch?v=wgrwtb8Oh3A
+120,119,2026-12-06,I Like The View,Lil Wayne,Tha Carter IV (2011),https://www.instagram.com/reel/DgnNkDFxvfn/,https://music.apple.com/cv/song/i-like-the-view/1580652582,https://www.youtube.com/watch?v=FlUnM4EiC0M
+121,120,2026-12-06,We Gon Get Paid,Lil Wayne,,https://www.instagram.com/reel/Dgncfy7gQM2/,,https://www.youtube.com/watch?v=ZH7ztLbMu5Y
+122,121,2026-12-06,You,Lloyd feat. Lil Wayne,Street Love (2007),https://www.instagram.com/reel/DgocZ9dgUXR/,https://music.apple.com/us/album/you-feat-lil-wayne/1440761305?i=1440761318&uo=4,https://www.youtube.com/watch?v=YVLHaqeJzEk
+123,122,2026-12-08,Brown Paper Bag,DJ Khaled feat. Lil Wayne,We the Best (2007),https://www.instagram.com/reel/DgsQtOTxnAv/,https://music.apple.com/us/album/brown-paper-bag-feat-young-jeezy-juelz-santana-rick/1347166322?i=1347166330&uo=4,https://www.youtube.com/watch?v=fmNYaqvlBVI
+124,123,2026-12-08,Thank You,Mack Maine & Lil Wayne,Zone Out Season 2 (2009),https://www.instagram.com/reel/DgtYaHWRGgW/,,
+125,124,2026-12-09,Prom Queen,Lil Wayne,Rebirth (2010),https://www.instagram.com/reel/Dgv32UrRyIq/,https://music.apple.com/us/album/prom-queen/1445278889?i=1445278891&uo=4,https://www.youtube.com/watch?v=lTurfn7vvCk
+126,125,2026-12-10,My Birthday,Lil Wayne,Don't Let It Go To Waste (2012),https://www.instagram.com/reel/DgxVHavRdJ6/,,https://www.youtube.com/watch?v=AN_0nSoDjXs
+127,126,2026-12-11,You,Lil Wayne,,https://www.instagram.com/reel/Dg0wYV8xzDk/,,
+128,127,2026-12-12,Uh Ohhh,Ja Rule feat. Lil Wayne,The Mirror (2009),https://www.instagram.com/reel/Dg2hha3xbxF/,,https://www.youtube.com/watch?v=AzdTIGqBRHo
+129,128,2026-12-16,Grew Up A Screw Up,Lil Wayne,Lil Weezy Ana Vol. 1 (2006),https://www.instagram.com/reel/DhAy5x3RVdz/,,https://www.youtube.com/watch?v=NrOH0k4XR8o
+130,129,2026-12-17,Broke Up,Lil Wayne feat. Fre$H & Gudda Gudda,No Ceilings (2009),https://www.instagram.com/reel/DhEPxqYgCOq/,https://music.apple.com/ca/song/broke-up-feat-fre%24h-gudda-gudda/1528650158,https://www.youtube.com/watch?v=yZ4vrRnkboE
+131,130,2026-12-21,Losing My Mind,Gorilla Zoe feat. Lil Wayne,I Am Atlanta (2008),https://www.instagram.com/reel/DhOV0SDxZik/,,https://www.youtube.com/watch?v=upvSI8fxK1s
+132,131,2026-12-21,9mm,David Banner & Akon feat. Lil Wayne,The Greatest Story Ever Told (2008),https://www.instagram.com/reel/DhO4JyDRfHU/,https://music.apple.com/cv/album/the-greatest-story-ever-told/1443641006,https://www.youtube.com/watch?v=Yh0pPUiIoRY
+133,132,2026-12-22,Salute Me,Fabolous feat. Lil Wayne,Loso's Way (2009),https://www.instagram.com/reel/DhQHHX_NOQ9/,https://music.apple.com/us/song/salute-feat-lil-wayne/1472510411,https://www.youtube.com/watch?v=ZwSGa_j9JQk
+134,133,2026-12-22,Turn My Swag On Remix,Soulja Boy feat. Lil Wayne,,https://www.instagram.com/reel/DhQskSGxFeg/,,https://www.youtube.com/watch?v=iaFa0sYjId8
+135,134,2026-12-22,Banned From TV,Lil Wayne,No Ceilings (2009),https://www.instagram.com/reel/DhRdYkbq9G_/,https://music.apple.com/us/album/no-ceilings/1528649764,https://www.youtube.com/watch?v=9Qx6Wjn55Mk
+136,135,2026-12-23,Birds Flying High,Lil Wayne feat. Juelz Santana,Blow (2006),https://www.instagram.com/reel/DhSr2Vkt0wF/,,https://www.youtube.com/watch?v=qzImfFE5L9U
+137,136,2026-12-23,I Got Some Money On Me,Lil Wayne feat. Birdman,Tha Carter IV (2011),https://www.instagram.com/reel/DhT3xC-Rke1/,https://music.apple.com/cv/song/i-got-some-money-on-me-feat-birdman/1580652589,https://www.youtube.com/watch?v=6F0X1PtvNUQ
+138,137,2026-12-26,I'm The Truth,Lil Wayne,,https://www.instagram.com/reel/DhbQoZuRPvi/,,https://www.youtube.com/watch?v=diT3cIJBfIQ
+139,138,2026-12-26,Color Me Bad,Lil Wayne,The Incredible Truth (2009),https://www.instagram.com/reel/DhbfsOcR3iG/,,https://www.youtube.com/watch?v=Y1aeXgZNChQ
+140,139,2026-12-27,Rude Boy,Lil Wayne,,https://www.instagram.com/reel/DhdUcTXCR30/,,
+141,140,2026-12-27,Money In My Pocket,Short Dawg feat. Lil Wayne,,https://www.instagram.com/reel/DhdmX-RxobI/,,https://www.youtube.com/watch?v=jIAYZr1ehdw
+142,141,2026-12-28,Dipset,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/Dhgj875q-Ou/,https://music.apple.com/gb/album/da-drought-3/1829406765,https://www.youtube.com/watch?v=JHHOpICSFf0
+143,142,2026-12-29,Back On My Grizzy,Lil Wayne,Da Drought 3 (2007),https://www.instagram.com/reel/DhiZ_4OiPeI/,https://music.apple.com/us/album/back-on-my-grizzy/1829406765?i=1829407179&uo=4,https://www.youtube.com/watch?v=zKzoMAMgNLw
+144,143,2026-12-29,They Still Like Me,Lil Wayne,Dedication 2 (2006),https://www.instagram.com/reel/DhjW9-5KoaV/,,https://www.youtube.com/watch?v=oixSVDngp7k
+145,144,2026-12-30,Shine,"Lil Wayne feat. Baby, Mack 10 & Mikkey",Lights Out (2000),https://www.instagram.com/reel/Dhk0YFhipXT/,https://music.apple.com/us/album/shine-feat-baby-mack-10-mikkey/1444139018?i=1444139251&uo=4,https://www.youtube.com/watch?v=vyaTAr8W0U0
+146,145,2026-12-30,Blucka Blucka Freestyle,Lil Wayne,,https://www.instagram.com/reel/DhlTFQtRYyW/,,
+147,146,2026-12-30,Big Bad Wolf,Lil Wayne,Dedication 6: Reloaded (2018),https://www.instagram.com/reel/Dhly8UixSoM/,,https://www.youtube.com/watch?v=lYATz3STgew
+148,147,2026-12-31,??,Lil Wayne,,https://www.instagram.com/reel/DhniaCoK404/,,

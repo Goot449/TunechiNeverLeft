@@ -26,7 +26,7 @@ The track list lives in [`data/tracks.csv`](data/tracks.csv). Corrections includ
 1. Fork the repo, or use GitHub's web editor on `data/tracks.csv` and let it create a branch for you.
 2. Make the smallest change that fixes the issue.
 3. Keep the header row and column order exactly as they are.
-4. Keep `position` values sequential with no gaps or duplicates. If you insert a missing track in the middle, renumber the following rows.
+4. Keep `position` values sequential with no gaps or duplicates. If you insert a missing track in the middle, renumber the following rows. `series_number` is the number Josh shows on screen: it matches `position` through 46, the bonus "Damn I'm Cold" entry is 46.5, and every later track is `position − 1`. New tracks at the end get the previous track's `series_number` + 1.
 5. Use `YYYY-MM-DD` dates.
 6. Only add Apple Music/YouTube links you have verified open the exact song. Prefer official artist, label, VEVO, or “- Topic” uploads on YouTube. Leave the field blank rather than guessing.
 7. In the pull request description, explain what changed and link your evidence: the Instagram reel, the official upload, or another reliable source.

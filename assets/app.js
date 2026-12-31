@@ -65,6 +65,13 @@ function youtubeId(url) {
   }
 }
 
+// Josh's on-screen series number (includes the #46.5 bonus entry, so it runs
+// one behind the internal position from #47 on). Position stays the internal
+// order for heard-progress and queues; series_number is what's displayed.
+function displayNumber(track) {
+  return track.series_number || String(track.position);
+}
+
 function formatDate(value) {
   const date = new Date(`${value}T12:00:00`);
   return Number.isNaN(date.getTime())
@@ -88,7 +95,9 @@ function renderStats() {
 
   const latest = tracks[tracks.length - 1];
   if (latest) {
-    $("#latest-track").innerHTML = `Latest addition: <strong>#${latest.position} ${latest.artist} — ${latest.title}</strong> · Posted ${formatDate(latest.date)}`;
+    $("#latest-track").innerHTML = `Latest addition: <strong>#${displayNumber(latest)} ${latest.artist} — ${latest.title}</strong> · Posted ${formatDate(latest.date)}`;
+    $("#numbering-note").textContent =
+      `${tracks.length} tracks · up to #${displayNumber(latest)} — numbers match Josh's on-screen numbering, including his #46.5 bonus entry (“Damn I'm Cold”), so the track count runs one ahead of the latest number.`;
   }
 }
 
@@ -109,9 +118,9 @@ function renderQueues() {
     link.target = "_blank";
     link.rel = "noopener";
     link.innerHTML = `
-      <strong>Part ${part} · Tracks ${chunk[0].position}–${chunk[chunk.length - 1].position}</strong>
+      <strong>Part ${part} · Tracks #${displayNumber(chunk[0])}–#${displayNumber(chunk[chunk.length - 1])}</strong>
       <span>${playable.length} videos in series order</span>
-      ${skipped.length ? `<small>Skipped, no YouTube link yet: ${skipped.map((track) => `#${track.position} ${track.title}`).join(", ")}</small>` : "<small>Every track in this part is included.</small>"}
+      ${skipped.length ? `<small>Skipped, no YouTube link yet: ${skipped.map((track) => `#${displayNumber(track)} ${track.title}`).join(", ")}</small>` : "<small>Every track in this part is included.</small>"}
     `;
     container.append(link);
   }
@@ -164,8 +173,15 @@ function renderAlbumFilter() {
 
 function matchesFilter(track) {
   const query = $("#search").value.trim().toLowerCase();
-  const haystack = `${track.title} ${track.artist} ${track.album || ""}`.toLowerCase();
-  if (query && !haystack.includes(query)) return false;
+  // A bare number (with or without #) searches Josh's series number exactly,
+  // so "47" finds #47 and "46.5" finds the bonus entry.
+  const numberQuery = /^#?(\d+(?:\.\d+)?)$/.exec(query);
+  if (numberQuery) {
+    if (displayNumber(track) !== numberQuery[1]) return false;
+  } else {
+    const haystack = `${track.title} ${track.artist} ${track.album || ""} #${displayNumber(track)}`.toLowerCase();
+    if (query && !haystack.includes(query)) return false;
+  }
   if (activeAlbum === NO_ALBUM && track.album) return false;
   if (activeAlbum && activeAlbum !== NO_ALBUM && track.album !== activeAlbum) return false;
 
@@ -196,7 +212,7 @@ function trackItem(track) {
 
     const position = document.createElement("div");
     position.className = "position";
-    position.textContent = track.position;
+    position.textContent = displayNumber(track);
 
     const body = document.createElement("div");
     const title = document.createElement("h3");
@@ -222,10 +238,10 @@ function trackItem(track) {
     fixButton.type = "button";
     fixButton.className = "fix-button";
     fixButton.textContent = "Fix";
-    fixButton.title = `Report a correction for track ${track.position}`;
+    fixButton.title = `Report a correction for track #${displayNumber(track)}`;
     fixButton.addEventListener("click", () => {
       const form = $("#correction-form");
-      form.elements.track.value = `#${track.position} — ${track.artist} — ${track.title}`;
+      form.elements.track.value = `#${displayNumber(track)} — ${track.artist} — ${track.title}`;
       document.querySelector("#contribute")?.scrollIntoView({ behavior: "smooth" });
       form.elements.problem.focus({ preventScroll: true });
     });
@@ -459,7 +475,7 @@ $("#suggestion-form").addEventListener("submit", (event) => {
   const inSeries = tracks.find((track) => normalizeText(`${track.artist} ${track.title}`) === wanted);
   const alreadySuggested = openSuggestions.find((suggestion) => normalizeText(suggestion.cleanTitle) === wanted);
   if (inSeries) {
-    warning.textContent = `That song is already #${inSeries.position} in the series, so it doesn't need a suggestion.`;
+    warning.textContent = `That song is already #${displayNumber(inSeries)} in the series, so it doesn't need a suggestion.`;
     return;
   }
   if (alreadySuggested) {

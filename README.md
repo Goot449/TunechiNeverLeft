@@ -27,7 +27,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). The short version: edit `data/tracks.csv
 
 | Column | Meaning |
 | --- | --- |
-| `position` | Series order, starting at 1 with no gaps |
+| `position` | Internal series order, starting at 1 with no gaps |
+| `series_number` | The number Josh shows on screen for the track (see below) |
 | `date` | Date the reel was posted (`YYYY-MM-DD`) |
 | `title` | Song title |
 | `artist` | Credited artist(s) |
@@ -37,6 +38,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). The short version: edit `data/tracks.csv
 | `youtube_url` | Confident YouTube match, or blank |
 
 Blank links are intentional where no confident match has been verified, and a blank `album` means the track isn't on a known release (loose leak, freestyle clip, etc.). Please don't guess to fill a blank.
+
+Track numbers on the site are Josh's on-screen `series_number`, not the internal `position`. They match through #46, then Josh posted a bonus entry, "Damn I'm Cold", as #46.5, so every later track's series number is one less than its position — the list holds one more track than the latest number (e.g. 148 tracks, up to #147).
 
 ## Local preview
 
