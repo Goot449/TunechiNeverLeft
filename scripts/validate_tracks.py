@@ -19,6 +19,7 @@ EXPECTED_HEADER = [
     "date",
     "title",
     "artist",
+    "album",
     "instagram_url",
     "apple_music_url",
     "youtube_url",
@@ -78,6 +79,7 @@ def main() -> int:
             previous_date = posted
 
         for field in ("title", "artist", "instagram_url"):
+            # album may be blank: loose leaks/freestyles are not on a release
             if not (row.get(field) or "").strip():
                 errors.append(f"{where}: {field} must not be blank")
 
@@ -94,6 +96,12 @@ def main() -> int:
                     f"{seen_instagram[instagram]}"
                 )
             seen_instagram[instagram] = index
+
+        album = (row.get("album") or "").strip()
+        if album and not re.search(r"\(\d{4}\)$", album):
+            errors.append(
+                f"{where}: album must look like 'Project Name (Year)' or be blank, got {album!r}"
+            )
 
         apple = (row.get("apple_music_url") or "").strip()
         if apple:
@@ -127,9 +135,11 @@ def main() -> int:
         for row in rows
         if not row["apple_music_url"].strip() and not row["youtube_url"].strip()
     )
+    album_count = sum(1 for row in rows if row["album"].strip())
     print(
         f"OK: {len(rows)} tracks · {youtube_count} YouTube · "
-        f"{apple_count} Apple Music · {no_link_count} with no confident link yet"
+        f"{apple_count} Apple Music · {album_count} with album/mixtape · "
+        f"{no_link_count} with no confident link yet"
     )
     return 0
 

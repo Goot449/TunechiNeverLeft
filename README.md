@@ -31,11 +31,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). The short version: edit `data/tracks.csv
 | `date` | Date the reel was posted (`YYYY-MM-DD`) |
 | `title` | Song title |
 | `artist` | Credited artist(s) |
+| `album` | Album/mixtape the track is from, as `Project Name (Year)`, or blank if it isn't on a release |
 | `instagram_url` | Original @justjoshgreer reel |
 | `apple_music_url` | Confident Apple Music match, or blank |
 | `youtube_url` | Confident YouTube match, or blank |
 
-Blank links are intentional where no confident match has been verified. Please don't guess a link to fill a blank.
+Blank links are intentional where no confident match has been verified, and a blank `album` means the track isn't on a known release (loose leak, freestyle clip, etc.). Please don't guess to fill a blank.
 
 ## Local preview
 

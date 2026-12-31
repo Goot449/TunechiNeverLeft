@@ -92,8 +92,20 @@
       <div class="controls">
         <label class="search">
           <span class="sr-only">Search tracks</span>
-          <input id="search" type="search" placeholder="Search title or artist…" autocomplete="off">
+          <input id="search" type="search" placeholder="Search title, artist, or album/mixtape…" autocomplete="off">
         </label>
+        <div class="controls-row">
+          <label class="album-filter">
+            <span>Album / mixtape</span>
+            <select id="album-filter">
+              <option value="">All albums &amp; mixtapes</option>
+            </select>
+          </label>
+          <div class="filters view-toggle" role="group" aria-label="Track list view">
+            <button type="button" data-view="series" class="active">Series order</button>
+            <button type="button" data-view="album">Group by album/mixtape</button>
+          </div>
+        </div>
         <div class="filters" role="group" aria-label="Filter tracks">
           <button type="button" data-filter="all" class="active">All</button>
           <button type="button" data-filter="apple">Apple Music</button>

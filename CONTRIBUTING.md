@@ -18,6 +18,7 @@ The track list lives in [`data/tracks.csv`](data/tracks.csv). Corrections includ
 - Fixing a title, artist credit, or post date.
 - Replacing a wrong or dead Apple Music/YouTube link.
 - Filling a blank link with a verified official upload.
+- Fixing or filling the `album` (album/mixtape) for a track, formatted as `Project Name (Year)`; leave it blank if the track isn't on a release.
 - Adding a series post that is missing from the list.
 
 ### How to open the PR

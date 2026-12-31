@@ -4,6 +4,9 @@ const HEARD_KEY = "tunechi-never-left-heard-v1";
 let tracks = [];
 let openSuggestions = [];
 let activeFilter = "all";
+let activeAlbum = "";
+let activeView = "series";
+const NO_ALBUM = "__none__";
 let heard = new Set(JSON.parse(localStorage.getItem(HEARD_KEY) || "[]"));
 
 const $ = (selector) => document.querySelector(selector);
@@ -114,10 +117,57 @@ function renderQueues() {
   }
 }
 
+function albumYear(album) {
+  const match = /\((\d{4})\)\s*$/.exec(album || "");
+  return match ? Number(match[1]) : 9999;
+}
+
+function albumGroups(list) {
+  const groups = new Map();
+  for (const track of list) {
+    const key = track.album || NO_ALBUM;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(track);
+  }
+  return [...groups.entries()].sort(([a], [b]) => {
+    if (a === NO_ALBUM) return 1;
+    if (b === NO_ALBUM) return -1;
+    return albumYear(a) - albumYear(b) || a.localeCompare(b);
+  });
+}
+
+function renderAlbumFilter() {
+  const select = $("#album-filter");
+  const counts = new Map();
+  for (const track of tracks) {
+    const key = track.album || NO_ALBUM;
+    counts.set(key, (counts.get(key) || 0) + 1);
+  }
+  const options = [...counts.entries()].sort(([a], [b]) => {
+    if (a === NO_ALBUM) return 1;
+    if (b === NO_ALBUM) return -1;
+    return albumYear(a) - albumYear(b) || a.localeCompare(b);
+  });
+  select.replaceChildren();
+  const all = document.createElement("option");
+  all.value = "";
+  all.textContent = `All albums & mixtapes (${tracks.length})`;
+  select.append(all);
+  for (const [album, count] of options) {
+    const option = document.createElement("option");
+    option.value = album;
+    option.textContent = `${album === NO_ALBUM ? "No album/mixtape" : album} (${count})`;
+    select.append(option);
+  }
+  select.value = activeAlbum;
+}
+
 function matchesFilter(track) {
   const query = $("#search").value.trim().toLowerCase();
-  const haystack = `${track.title} ${track.artist}`.toLowerCase();
+  const haystack = `${track.title} ${track.artist} ${track.album || ""}`.toLowerCase();
   if (query && !haystack.includes(query)) return false;
+  if (activeAlbum === NO_ALBUM && track.album) return false;
+  if (activeAlbum && activeAlbum !== NO_ALBUM && track.album !== activeAlbum) return false;
 
   switch (activeFilter) {
     case "apple": return Boolean(track.apple_music_url);
@@ -138,12 +188,7 @@ function trackLink(label, href) {
   return link;
 }
 
-function renderTracks() {
-  const list = $("#track-list");
-  const visible = tracks.filter(matchesFilter);
-  list.replaceChildren();
-
-  for (const track of visible) {
+function trackItem(track) {
     const item = document.createElement("li");
     item.className = `track${heard.has(track.instagram_url) ? " heard" : ""}`;
     item.id = `track-${track.position}`;
@@ -159,7 +204,9 @@ function renderTracks() {
     title.textContent = track.title;
     const meta = document.createElement("p");
     meta.className = "track-meta";
-    meta.textContent = `${track.artist} · Posted ${formatDate(track.date)}`;
+    meta.textContent = track.album
+      ? `${track.artist} · ${track.album} · Posted ${formatDate(track.date)}`
+      : `${track.artist} · Posted ${formatDate(track.date)}`;
     const links = document.createElement("div");
     links.className = "track-links";
     if (track.apple_music_url) links.append(trackLink("Apple Music", track.apple_music_url));
@@ -200,7 +247,31 @@ function renderTracks() {
     label.append(checkbox, document.createTextNode("Heard"));
 
     item.append(position, body, label);
-    list.append(item);
+    return item;
+}
+
+function renderTracks() {
+  const list = $("#track-list");
+  const visible = tracks.filter(matchesFilter);
+  list.replaceChildren();
+
+  if (activeView === "album") {
+    for (const [album, group] of albumGroups(visible)) {
+      const header = document.createElement("li");
+      header.className = "album-group-head";
+      const name = document.createElement("h3");
+      name.textContent = album === NO_ALBUM ? "No album/mixtape" : album;
+      const count = document.createElement("span");
+      const total = tracks.filter((track) => (track.album || NO_ALBUM) === album).length;
+      count.textContent = group.length === total
+        ? `${total} track${total === 1 ? "" : "s"} in the series`
+        : `${group.length} of ${total} tracks shown`;
+      header.append(name, count);
+      list.append(header);
+      for (const track of group) list.append(trackItem(track));
+    }
+  } else {
+    for (const track of visible) list.append(trackItem(track));
   }
 
   $("#result-count").textContent = `Showing ${visible.length} of ${tracks.length} tracks`;
@@ -279,6 +350,7 @@ async function init() {
       .map((track) => ({ ...track, position: Number(track.position) }))
       .sort((a, b) => a.position - b.position);
     renderQueues();
+    renderAlbumFilter();
     renderTracks();
   } catch (error) {
     $("#result-count").textContent = "Couldn't load the track list. Please refresh, or check the data file on GitHub.";
@@ -287,6 +359,19 @@ async function init() {
 }
 
 $("#search").addEventListener("input", renderTracks);
+$("#album-filter").addEventListener("change", (event) => {
+  activeAlbum = event.target.value;
+  renderTracks();
+});
+document.querySelectorAll("[data-view]").forEach((button) => {
+  button.addEventListener("click", () => {
+    activeView = button.dataset.view;
+    document.querySelectorAll("[data-view]").forEach((item) =>
+      item.classList.toggle("active", item === button)
+    );
+    renderTracks();
+  });
+});
 document.querySelectorAll("[data-filter]").forEach((button) => {
   button.addEventListener("click", () => {
     activeFilter = button.dataset.filter;
@@ -300,6 +385,12 @@ $("#next-unheard").addEventListener("click", () => {
   const next = tracks.find((track) => !heard.has(track.instagram_url));
   if (!next) return;
   activeFilter = "all";
+  activeAlbum = "";
+  $("#album-filter").value = "";
+  activeView = "series";
+  document.querySelectorAll("[data-view]").forEach((item) =>
+    item.classList.toggle("active", item.dataset.view === "series")
+  );
   $("#search").value = "";
   document.querySelectorAll("[data-filter]").forEach((item) =>
     item.classList.toggle("active", item.dataset.filter === "all")
