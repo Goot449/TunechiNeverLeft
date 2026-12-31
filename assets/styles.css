@@ -120,8 +120,22 @@ main { display: grid; gap: 22px; padding-bottom: 28px; }
   padding: 16px 4px; border-top: 1px solid var(--line); scroll-margin-top: 24px;
 }
 .track.heard .track-title, .track.heard .track-meta { opacity: .48; }
+.track.heard .album-tag { opacity: .55; }
 .position { color: var(--accent); font-size: 1.35rem; font-weight: 900; text-align: right; }
 .track-title { margin: 0; font-size: 1.08rem; line-height: 1.25; }
+/* Album/mixtape tag pill, ported from the Muse Space: gold semibold text
+   on a dark plum pill with a ◎ disc glyph. */
+.album-tag {
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 6px;
+  min-height: 36px; max-width: 100%; padding: 4px 12px; border: 0;
+  border-radius: 9999px; background: #1f1830; color: #f0b429;
+  font: inherit; font-size: 14px; font-weight: 600; line-height: 1.25;
+  text-align: left; cursor: pointer;
+}
+.album-tag-icon { flex-shrink: 0; }
+.album-tag-name { overflow-wrap: break-word; }
+.album-tag:hover { background: #2a2044; }
+.album-tag:focus-visible { outline: 2px solid #f0b429; outline-offset: 2px; }
 .track-meta { margin: 4px 0 0; color: var(--muted); }
 .track-links { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
 .track-links a {

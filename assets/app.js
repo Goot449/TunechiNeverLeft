@@ -1,11 +1,14 @@
 const REPO = "Goot449/TunechiNeverLeft";
 const HEARD_KEY = "tunechi-never-left-heard-v1";
+const SORT_KEY = "tunechi-never-left-sort-v1";
 
 let tracks = [];
 let openSuggestions = [];
 let activeFilter = "all";
 let activeAlbum = "";
 let activeView = "series";
+// "series" = oldest first (the order Josh posted them); "recent" = newest first.
+let activeSort = localStorage.getItem(SORT_KEY) === "recent" ? "recent" : "series";
 const NO_ALBUM = "__none__";
 let heard = new Set(JSON.parse(localStorage.getItem(HEARD_KEY) || "[]"));
 
@@ -220,9 +223,32 @@ function trackItem(track) {
     title.textContent = track.title;
     const meta = document.createElement("p");
     meta.className = "track-meta";
-    meta.textContent = track.album
-      ? `${track.artist} · ${track.album} · Posted ${formatDate(track.date)}`
-      : `${track.artist} · Posted ${formatDate(track.date)}`;
+    meta.textContent = `${track.artist} · Posted ${formatDate(track.date)}`;
+    // Album/mixtape shown as a tag pill, matching the Muse Space: gold
+    // semibold text on a dark plum pill with a ◎ disc glyph, under the
+    // artist/date line. Clicking it filters the list to that project.
+    // Suppressed in group-by-album view, where the project is the header.
+    let albumTag = null;
+    if (track.album && activeView !== "album") {
+      albumTag = document.createElement("button");
+      albumTag.type = "button";
+      albumTag.className = "album-tag";
+      albumTag.setAttribute("aria-label", `Show only tracks from ${track.album}`);
+      const icon = document.createElement("span");
+      icon.className = "album-tag-icon";
+      icon.setAttribute("aria-hidden", "true");
+      icon.textContent = "◎";
+      const name = document.createElement("span");
+      name.className = "album-tag-name";
+      name.textContent = track.album;
+      albumTag.append(icon, name);
+      albumTag.addEventListener("click", () => {
+        activeAlbum = track.album;
+        $("#album-filter").value = activeAlbum;
+        renderTracks();
+        document.querySelector("#tracks")?.scrollIntoView({ behavior: "smooth" });
+      });
+    }
     const links = document.createElement("div");
     links.className = "track-links";
     if (track.apple_music_url) links.append(trackLink("Apple Music", track.apple_music_url));
@@ -246,7 +272,8 @@ function trackItem(track) {
       form.elements.problem.focus({ preventScroll: true });
     });
     links.append(fixButton);
-    body.append(title, meta, links);
+    if (albumTag) body.append(title, meta, albumTag, links);
+    else body.append(title, meta, links);
 
     const label = document.createElement("label");
     label.className = "heard-control";
@@ -266,9 +293,18 @@ function trackItem(track) {
     return item;
 }
 
+// Display order for the track list. Tracks are stored in series order
+// (position ascending); "recent" simply reverses that, so the newest post
+// (#147) is first and #1 last, with #46.5 between #47 and #46. Filtering,
+// search, and grouping all operate on this ordered list, so they compose
+// with the sort. Queues and heard progress always use series order.
+function sortedTracks(list) {
+  return activeSort === "recent" ? [...list].reverse() : list;
+}
+
 function renderTracks() {
   const list = $("#track-list");
-  const visible = tracks.filter(matchesFilter);
+  const visible = sortedTracks(tracks.filter(matchesFilter));
   list.replaceChildren();
 
   if (activeView === "album") {
@@ -290,7 +326,12 @@ function renderTracks() {
     for (const track of visible) list.append(trackItem(track));
   }
 
-  $("#result-count").textContent = `Showing ${visible.length} of ${tracks.length} tracks`;
+  const sortLabel = activeSort === "recent" ? "recent first" : "series order";
+  $("#result-count").textContent =
+    `Showing ${visible.length} of ${tracks.length} tracks · ${sortLabel}` +
+    (activeView === "album" && activeSort === "recent" ? " within each album/mixtape" : "");
+  $("#tracks-eyebrow").textContent =
+    activeView === "album" ? "Grouped by album/mixtape" : activeSort === "recent" ? "Recent first" : "Series order";
   $("#empty-state").hidden = visible.length !== 0;
   renderStats();
 }
@@ -377,6 +418,12 @@ async function init() {
 $("#search").addEventListener("input", renderTracks);
 $("#album-filter").addEventListener("change", (event) => {
   activeAlbum = event.target.value;
+  renderTracks();
+});
+$("#sort-order").value = activeSort;
+$("#sort-order").addEventListener("change", (event) => {
+  activeSort = event.target.value === "recent" ? "recent" : "series";
+  localStorage.setItem(SORT_KEY, activeSort);
   renderTracks();
 });
 document.querySelectorAll("[data-view]").forEach((button) => {

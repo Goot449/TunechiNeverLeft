@@ -40,7 +40,7 @@
           <p class="eyebrow">Play it straight through</p>
           <h2 id="queues-heading">YouTube queues</h2>
         </div>
-        <p>YouTube caps a queue link at 50 videos, so the series is split into parts. Tracks without a confident YouTube link are skipped in the queue and called out below.</p>
+        <p>YouTube caps a queue link at 50 videos, so the series is split into parts. Queues always play in series order, whatever sort you pick below. Tracks without a confident YouTube link are skipped in the queue and called out below.</p>
       </div>
       <div id="queues" class="queue-grid"></div>
     </section>
@@ -73,7 +73,7 @@
     <section id="tracks" class="panel" aria-labelledby="tracks-heading">
       <div class="section-head">
         <div>
-          <p class="eyebrow">Series order</p>
+          <p class="eyebrow" id="tracks-eyebrow">Series order</p>
           <h2 id="tracks-heading">The journey</h2>
         </div>
         <div class="progress-wrap">
@@ -100,6 +100,13 @@
             <span>Album / mixtape</span>
             <select id="album-filter">
               <option value="">All albums &amp; mixtapes</option>
+            </select>
+          </label>
+          <label class="album-filter">
+            <span>Sort</span>
+            <select id="sort-order">
+              <option value="series">Series order (oldest first)</option>
+              <option value="recent">Recent first</option>
             </select>
           </label>
           <div class="filters view-toggle" role="group" aria-label="Track list view">
