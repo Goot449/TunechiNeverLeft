@@ -35,6 +35,19 @@ h1 {
 }
 h2 { margin: 0; font-size: clamp(1.7rem, 4vw, 2.5rem); line-height: 1.05; letter-spacing: -.025em; }
 .lede { max-width: 720px; color: #d8d2e4; font-size: clamp(1.05rem, 2.4vw, 1.3rem); }
+/* Jan 14, 2027 Walk of Fame banner: gold-on-plum like the album tags.
+   Date-aware in app.js — hidden entirely after ceremony day. */
+.walk-banner {
+  display: flex; align-items: center; gap: 10px; max-width: 720px;
+  margin-top: 22px; padding: 13px 18px; border: 1px solid rgba(240,180,41,.45);
+  border-radius: var(--radius); background: #1f1830; color: #f0b429;
+  font-weight: 650; text-decoration: none;
+}
+.walk-banner[hidden] { display: none; }
+.walk-banner:hover { background: #2a2044; border-color: #f0b429; }
+.walk-banner:focus-visible { outline: 2px solid #f0b429; outline-offset: 2px; }
+.walk-banner-star { flex-shrink: 0; font-size: 1.25rem; line-height: 1; }
+.walk-banner-arrow { flex-shrink: 0; margin-left: auto; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0; }
 .button {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;

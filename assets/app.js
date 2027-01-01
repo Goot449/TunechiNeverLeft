@@ -14,6 +14,32 @@ let heard = new Set(JSON.parse(localStorage.getItem(HEARD_KEY) || "[]"));
 
 const $ = (selector) => document.querySelector(selector);
 
+// Hollywood Walk of Fame banner: Lil Wayne receives the first star of 2027 on
+// Thursday, Jan 14, 2027 at 11:30am PT / 2:30pm ET. Date-aware so it never
+// goes stale — "gets his star" before the day, "today" on Jan 14 (Pacific,
+// where the ceremony is), and hidden entirely after.
+function walkBannerText(now = new Date()) {
+  const pacificDate = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "America/Los_Angeles",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit"
+  }).format(now);
+  if (pacificDate > "2027-01-14") return null;
+  if (pacificDate === "2027-01-14") {
+    return "Today: Lil Wayne receives his Hollywood Walk of Fame star at 11:30am PT / 2:30pm ET — watch live at walkoffame.com";
+  }
+  return "Lil Wayne gets his Hollywood Walk of Fame star Thursday, Jan 14 at 11:30am PT / 2:30pm ET — the first star of 2027, streaming live at walkoffame.com";
+}
+
+function renderWalkBanner() {
+  const banner = $("#walk-banner");
+  const text = walkBannerText();
+  if (!banner || !text) return;
+  $("#walk-banner-text").textContent = text;
+  banner.hidden = false;
+}
+
 function parseCsv(text) {
   const rows = [];
   let row = [];
@@ -500,6 +526,7 @@ $("#reset-progress").addEventListener("click", () => {
   renderTracks();
 });
 
+renderWalkBanner();
 init();
 
 
