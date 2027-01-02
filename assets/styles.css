@@ -119,6 +119,12 @@ main { display: grid; gap: 22px; padding-bottom: 28px; }
   max-width: min(420px, 100%); padding: 10px 12px; border: 1px solid var(--line);
   border-radius: 12px; background: #101018; color: var(--text); font: inherit; font-weight: 600;
 }
+.queue-visible { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.queue-visible-button { text-decoration: none; }
+.queue-visible-button:disabled { opacity: .45; cursor: not-allowed; }
+.queue-visible-button:disabled:hover { border-color: var(--line); }
+.queue-visible-label { font-weight: 700; }
+.queue-visible-note { color: var(--muted); font-size: .9rem; }
 .album-group-head {
   display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline;
   padding: 26px 4px 4px; border-top: 1px solid var(--line);

@@ -328,10 +328,84 @@ function sortedTracks(list) {
   return activeSort === "recent" ? [...list].reverse() : list;
 }
 
+// "Queue visible" button in the filter section: builds a YouTube queue from
+// exactly the tracks currently on screen — active search, album/link/heard
+// filters, and sort — in displayed order, so filtering to one album/mixtape
+// (or recent-first, or unheard, …) makes that playlist. Tracks without a
+// YouTube link are skipped and called out. YouTube caps a queue link at 50
+// videos and silently drops the rest, so over 50 the queue is split into
+// labeled parts rather than truncated.
+const QUEUE_CAP = 50;
+
+function queueChunks(ids) {
+  const chunks = [];
+  for (let start = 0; start < ids.length; start += QUEUE_CAP) {
+    chunks.push(ids.slice(start, start + QUEUE_CAP));
+  }
+  return chunks;
+}
+
+function renderQueueVisible(displayed) {
+  const container = $("#queue-visible");
+  if (!container) return;
+  container.replaceChildren();
+
+  const ids = displayed.map((track) => youtubeId(track.youtube_url)).filter(Boolean);
+  const skipped = displayed.length - ids.length;
+
+  if (!ids.length) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "button small queue-visible-button";
+    button.disabled = true;
+    button.textContent = "▶ Queue visible (0)";
+    const note = document.createElement("span");
+    note.className = "queue-visible-note";
+    note.textContent = displayed.length
+      ? "None of the visible tracks has a YouTube link yet."
+      : "No tracks visible — loosen the search/filter to build a queue.";
+    container.append(button, note);
+    return;
+  }
+
+  const chunks = queueChunks(ids);
+  if (chunks.length > 1) {
+    const label = document.createElement("span");
+    label.className = "queue-visible-label";
+    label.textContent = `▶ Queue visible (${ids.length}) — YouTube caps a queue at ${QUEUE_CAP}, so it's split into parts:`;
+    container.append(label);
+  }
+  chunks.forEach((chunk, index) => {
+    const link = document.createElement("a");
+    link.className = "button small primary queue-visible-button";
+    link.href = `https://www.youtube.com/watch_videos?video_ids=${chunk.join(",")}`;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = chunks.length > 1
+      ? `Part ${index + 1} (${chunk.length})`
+      : `▶ Queue visible (${ids.length})`;
+    link.title = "Open a YouTube queue of the currently visible tracks, in displayed order";
+    container.append(link);
+  });
+  if (skipped) {
+    const note = document.createElement("span");
+    note.className = "queue-visible-note";
+    note.textContent = `${skipped} visible track${skipped === 1 ? "" : "s"} skipped — no YouTube link yet.`;
+    container.append(note);
+  }
+}
+
 function renderTracks() {
   const list = $("#track-list");
   const visible = sortedTracks(tracks.filter(matchesFilter));
   list.replaceChildren();
+
+  // The queue follows what's actually on screen: in group-by-album view
+  // that's group order with tracks in sort order within each group.
+  const displayed = activeView === "album"
+    ? albumGroups(visible).flatMap(([, group]) => group)
+    : visible;
+  renderQueueVisible(displayed);
 
   if (activeView === "album") {
     for (const [album, group] of albumGroups(visible)) {
